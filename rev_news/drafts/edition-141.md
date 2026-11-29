@@ -188,6 +188,15 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [Git undo helper](https://shellstreak.com/tools/git-undo) from shellstreak
+  lets you pick what went wrong (committed to the wrong branch, a bad commit,
+  staged the wrong file, deleted a branch, lost commits after `git reset --hard`,
+  26 situations in all) and shows the commands that fix it, each one explained,
+  with a practice repository in the browser to try them on first.
+  The in-browser repository uses isomorphic-git; every situation's commands
+  are also run against real Git when the site is built, and the results are
+  compared ([how it is checked](https://shellstreak.com/about/how-we-check)).
+  Free, no account needed.
 
 ## Releases
 
