@@ -191,6 +191,105 @@ __Git tools and sites__
 
 ## Releases
 
++ Git [2.56.1 and friends](https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/)
++ Git for Windows [v2.56.1(1)](https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.1)
++ gitoxide [0.62.0](https://github.com/GitoxideLabs/gitoxide/releases/tag/v0.62.0)
++ Grit [0.5.33](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.33),
+[0.5.32](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.32),
+[0.5.31](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.31),
+[0.5.30](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.30),
+[0.5.29](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.29),
+[0.5.28](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.28),
+[0.5.27](https://github.com/gitbutlerapp/grit/releases/tag/v0.5.27)
++ JGit [7.8.1](https://github.com/eclipse-jgit/jgit/releases/tag/v7.8.1.202611041320-r)
++ Gerrit Code Review [3.12.12](https://www.gerritcodereview.com/3.12.html#31212),
+[3.13.11](https://www.gerritcodereview.com/3.13.html#31311),
+[3.14.6](https://www.gerritcodereview.com/3.14.html#3146),
+[3.15.0-rc5](https://www.gerritcodereview.com/3.15.html#3150),
+[3.15.0](https://www.gerritcodereview.com/3.15.html#3150)
++ GitHub Enterprise [3.22.6](https://docs.github.com/enterprise-server@3.22/admin/release-notes#3.22.6),
+[3.21.11](https://docs.github.com/enterprise-server@3.21/admin/release-notes#3.21.11),
+[3.20.13](https://docs.github.com/enterprise-server@3.20/admin/release-notes#3.20.13),
+[3.19.17](https://docs.github.com/enterprise-server@3.19/admin/release-notes#3.19.17),
+[3.23.0](https://docs.github.com/enterprise-server@3.23/admin/release-notes#3.23.0),
+[3.22.5](https://docs.github.com/enterprise-server@3.22/admin/release-notes#3.22.5),
+[3.21.10](https://docs.github.com/enterprise-server@3.21/admin/release-notes#3.21.10),
+[3.20.12](https://docs.github.com/enterprise-server@3.20/admin/release-notes#3.20.12),
+[3.19.16](https://docs.github.com/enterprise-server@3.19/admin/release-notes#3.19.16),
+[3.22.4](https://docs.github.com/enterprise-server@3.22/admin/release-notes#3.22.4),
+[3.21.9](https://docs.github.com/enterprise-server@3.21/admin/release-notes#3.21.9),
+[3.20.11](https://docs.github.com/enterprise-server@3.20/admin/release-notes#3.20.11),
+[3.19.15](https://docs.github.com/enterprise-server@3.19/admin/release-notes#3.19.15),
+[3.22.3](https://docs.github.com/enterprise-server@3.22/admin/release-notes#3.22.3),
+[3.21.8](https://docs.github.com/enterprise-server@3.21/admin/release-notes#3.21.8),
+[3.20.10](https://docs.github.com/enterprise-server@3.20/admin/release-notes#3.20.10),
+[3.19.14](https://docs.github.com/enterprise-server@3.19/admin/release-notes#3.19.14)
++ GitLab [19.7](https://docs.gitlab.com/releases/19/gitlab-19-7-released/),
+[19.6](https://docs.gitlab.com/releases/19/gitlab-19-6-released/)
++ Gitea [28.4.0](https://github.com/go-gitea/gitea/releases/tag/v28.4.0),
+[28.3.0](https://github.com/go-gitea/gitea/releases/tag/v28.3.0)
++ GitKraken [12.7.0](https://help.gitkraken.com/gitkraken-desktop/current/),
+[12.6.2](https://help.gitkraken.com/gitkraken-desktop/current/),
+[12.6.0](https://help.gitkraken.com/gitkraken-desktop/current/)
++ GitHub Desktop [3.7.1](https://desktop.github.com/release-notes/),
+[3.7.0](https://desktop.github.com/release-notes/),
+[3.6.11](https://desktop.github.com/release-notes/)
++ lazygit [0.66.3](https://github.com/jesseduffield/lazygit/releases/tag/v0.66.3)
++ Garden [2.8.0](https://github.com/garden-rs/garden/releases/tag/v2.8.0)
++ Git Cola [4.20.1](https://github.com/git-cola/git-cola/releases/tag/v4.20.1),
+[4.20.0](https://github.com/git-cola/git-cola/releases/tag/v4.20.0)
++ GitButler [0.23.5](https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.5),
+[0.23.4](https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.4)
++ Sublime Merge [Build 2136](https://www.sublimemerge.com/download)
++ delta [0.23.0](https://github.com/dandavison/delta/releases/tag/0.23.0),
+[0.22.0](https://github.com/dandavison/delta/releases/tag/0.22.0),
+[0.21.2](https://github.com/dandavison/delta/releases/tag/0.21.2),
+[0.21.1](https://github.com/dandavison/delta/releases/tag/0.21.1),
+[0.21.0](https://github.com/dandavison/delta/releases/tag/0.21.0)
++ Kinetic Merge [1.26.0](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.26.0),
+[1.25.4](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.25.4),
+[1.25.3](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.25.3),
+[1.25.2](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.25.2),
+[1.25.1](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.25.1),
+[1.25.0](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.25.0),
+[1.24.2](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.24.2),
+[1.24.1](https://github.com/sageserpent-open/kineticMerge/releases/tag/v1.24.1)
++ git-cl [1.9.1](https://github.com/BHFock/git-cl/releases/tag/1.9.1),
+[1.9.0](https://github.com/BHFock/git-cl/releases/tag/1.9.0),
+[1.8.0](https://github.com/BHFock/git-cl/releases/tag/1.8.0),
+[1.7.6](https://github.com/BHFock/git-cl/releases/tag/1.7.6),
+[1.7.5](https://github.com/BHFock/git-cl/releases/tag/1.7.5),
+[1.7.4](https://github.com/BHFock/git-cl/releases/tag/1.7.4),
+[1.7.3](https://github.com/BHFock/git-cl/releases/tag/1.7.3),
+[1.7.2](https://github.com/BHFock/git-cl/releases/tag/1.7.2),
+[1.7.1](https://github.com/BHFock/git-cl/releases/tag/1.7.1),
+[1.7.0](https://github.com/BHFock/git-cl/releases/tag/1.7.0),
+[1.6.7](https://github.com/BHFock/git-cl/releases/tag/1.6.7),
+[1.6.6](https://github.com/BHFock/git-cl/releases/tag/1.6.6),
+[1.6.5](https://github.com/BHFock/git-cl/releases/tag/1.6.5),
+[1.6.4](https://github.com/BHFock/git-cl/releases/tag/1.6.4),
+[1.6.3](https://github.com/BHFock/git-cl/releases/tag/1.6.3),
+[1.6.2](https://github.com/BHFock/git-cl/releases/tag/1.6.2),
+[1.6.1](https://github.com/BHFock/git-cl/releases/tag/1.6.1),
+[1.6.0](https://github.com/BHFock/git-cl/releases/tag/1.6.0),
+[1.5.0](https://github.com/BHFock/git-cl/releases/tag/1.5.0),
+[1.4.3](https://github.com/BHFock/git-cl/releases/tag/1.4.3),
+[1.4.2](https://github.com/BHFock/git-cl/releases/tag/1.4.2),
+[1.4.1](https://github.com/BHFock/git-cl/releases/tag/1.4.1),
+[1.4.0](https://github.com/BHFock/git-cl/releases/tag/1.4.0),
+[1.3.0](https://github.com/BHFock/git-cl/releases/tag/1.3.0),
+[1.2.0](https://github.com/BHFock/git-cl/releases/tag/1.2.0)
++ GitHub CLI [2.106.0](https://github.com/cli/cli/releases/tag/v2.106.0),
+[2.105.0](https://github.com/cli/cli/releases/tag/v2.105.0),
+[2.104.0](https://github.com/cli/cli/releases/tag/v2.104.0)
++ GitLab CLI [1.133.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.133.0),
+[1.132.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.132.0),
+[1.131.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.131.0),
+[1.130.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.130.0),
+[1.129.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.129.0),
+[1.128.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.128.0),
+[1.127.0](https://gitlab.com/gitlab-org/cli/-/tags/v1.127.0)
++ git-bug [0.12.0](https://github.com/git-bug/git-bug/releases/tag/v0.12.0)
 
 ## Credits
 
