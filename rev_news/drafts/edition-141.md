@@ -224,8 +224,12 @@ __Git tools and sites__
 [3.21.8](https://docs.github.com/enterprise-server@3.21/admin/release-notes#3.21.8),
 [3.20.10](https://docs.github.com/enterprise-server@3.20/admin/release-notes#3.20.10),
 [3.19.14](https://docs.github.com/enterprise-server@3.19/admin/release-notes#3.19.14)
-+ GitLab [19.7](https://docs.gitlab.com/releases/19/gitlab-19-7-released/),
-[19.6](https://docs.gitlab.com/releases/19/gitlab-19-6-released/)
++ GitLab [19.6](https://docs.gitlab.com/releases/19/gitlab-19-6-released/),
+[19.6.2, 19.5.9, 19.4.11, 19.3.10, 19.2.11, 19.1.11, 19.0.12, 18.11.15](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/),
+[19.6.1, 19.5.8, 19.4.10](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/),
+[19.5.6, 19.4.8, 19.3.9](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-6-released/),
+[19.5.5, 19.4.7](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-5-released/),
+[19.5.4, 19.4.6, 19.3.8](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-4-released/)
 + Gitea [28.4.0](https://github.com/go-gitea/gitea/releases/tag/v28.4.0),
 [28.3.0](https://github.com/go-gitea/gitea/releases/tag/v28.3.0)
 + GitKraken [12.7.0](https://help.gitkraken.com/gitkraken-desktop/current/),
