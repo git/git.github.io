@@ -182,6 +182,8 @@ __Various__
 
 __Light reading__
 
++ [We tested the top Google answer for 29 developer errors](https://codeprofs.com/research/top-fix-test/) on Code Profs. Eight of the errors are Git errors, tested on Git 2.43. Four of the top answers worked as written and three needed a change: two assume `master` where a new repository may use `main` (or the reverse) and the `git mergetool` answer needs a merge tool configured first. The top answer for "push rejected (non-fast-forward)" didn't fix the error, because it rebases the branch onto itself instead of onto `origin/<branch>`.
+
 <!---
 __Easy watching__
 -->
