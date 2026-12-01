@@ -192,7 +192,7 @@ release.
 ## Developer Spotlight: Tian Yuchen
 
 _Editor’s note: This edition features a retrospective interview with a
-contributor who contributed to Git through a mentoring program. We hope
+contributor who worked on Git through a mentoring program. We hope
 the reflections shared by the GSoC contributor will provide an
 insightful perspective that benefits the community. As always, we
 welcome your thoughts and feedback!_
