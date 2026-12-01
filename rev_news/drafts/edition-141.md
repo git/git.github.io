@@ -63,7 +63,7 @@ on rationale, override semantics, documentation, and test organization.
 
 #### Threat Model, Hardening, and Reading from `HEAD`
 
-After Ravi sent a gentle ping, Junio C Hamano, the Git maintainer, replied
+After Ravi sent a gentle ping, Junio Hamano, the Git maintainer, replied
 with two major points. First, Junio noted a mismatch in Ravi's rationale.
 Reading from the working tree would diverge from hosting sites whenever an
 untracked file or uncommitted local edits existed, whereas always reading
@@ -192,7 +192,7 @@ release.
 ## Developer Spotlight: Tian Yuchen
 
 _Editor’s note: This edition features a retrospective interview with a
-contributor who worked on Git through a mentoring program. We hope
+contributor who contributed to Git through a mentoring program. We hope
 the reflections shared by the GSoC contributor will provide an
 insightful perspective that benefits the community. As always, we
 welcome your thoughts and feedback!_
