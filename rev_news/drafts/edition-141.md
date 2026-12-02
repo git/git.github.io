@@ -658,6 +658,12 @@ __Git tools and sites__
     + Compare with [EasyGit (eg)](https://github.com/dfabulich/easygit),
       mentioned in passing in [Edition #104](https://git.github.io/rev_news/2023/10/31/edition-104/),
       which also seems not to be actively developed.
++ [GitVantage](https://github.com/rocketraman/gitvantage/): Desktop dashboard that
+  keeps every git repository you care about on one screen — so nothing you're working
+  on quietly drifts out of sync, goes stale, or sits with uncommitted work you forgot
+  about. Think about it like a continous "git status" over everything.
+  Written in Kotlin with [Compose Multiplatform Desktop](https://kotlinlang.org/compose-multiplatform/)
+  and the [Nucleus](https://nucleusframework.dev/) framework, under GPL-3.0 license.
 + [OmniDiff](https://github.com/ivankovic/omnidiff): Fast, robust, accurate content-aware diffing.
   Supports code in 26 languages, images, fonts, PDFs, archives, and more.
   [See it in the browser](https://ivankovic.github.io/omnidiff/showcase/).
