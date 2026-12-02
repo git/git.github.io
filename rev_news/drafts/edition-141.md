@@ -338,6 +338,8 @@ welcome your thoughts and feedback!_
 ## Other News
 
 __Various__
++ [Codeberg.org domain suspension on 2026-11-18: investigations and post-mortems](https://codeberg.org/Codeberg/changelog/issues/7#issuecomment-28100157)
+  by Otto (@fnetX) as a comment on issue #7 in Codeberg/changelog repository.
 
 
 __Light reading__
@@ -346,6 +348,17 @@ __Light reading__
   [How to Respectfully Contribute to Open Source](https://dev.to/opensourcepledge/how-to-respectfully-contribute-to-open-source-cbh)
   by Vlad Miricioiu for Open Source Pledge on DEV\.to;<br>
   these posts led to [The Contributor Pledge](https://contributorpledge.com/) site.
++ [Run Spindle CI in your Namespace workspace](https://tangled.org/blog/namespace-engine/)
+  by Anirudh on Tangled Blog, continues series of articles about CI for Tangled
+  ([Tangled](https://tangled.org/) is a social-enabled Git collaboration platform
+  built on top of AT Protocol / ATProto, which was first mentioned
+  in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/)):
+    + [Run your own CI]() by oppi.li on Tangled Blog,
+      mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/).
+    + [Tangled CI runs on microVMs](https://blog.tangled.org/spindle-microvm/) by ptr.pet on Tangled blog,
+      mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
+    + [introducing spindle](https://blog.tangled.sh/ci) by Anirudh & Akshay on Tangled blog,
+      mentioned in [Git Rev News Edition #126](https://git.github.io/rev_news/2025/08/31/edition-126/).
 + [Accelerating development for massive Git repositories](https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/)
   by The Android ABFS Team on Google for Developers blog:
   compare [The Story of Scalar](https://blog.github.com/open-source/git/the-story-of-scalar/)
@@ -407,6 +420,90 @@ __Git tools and sites__
   It’s free while it’s a beta, and it comes without guarantees:
   no uptime commitment, no certifications (and no source code).<br>
   See also [Gitmoap, GitHub and GitLab, side by side.](https://gitmoap.com/#compare).
++ [BugStage](https://bugstage.dev/) is a Git web server and discussions board
+  for single-maintainers.  Note that BugStage is a side-project of its author,
+  there are no "Pull requests", no CI/CD support out of the box, and currently
+  no exposed Git hooks.  It is still very experimental and many things may change or break.
+  It is [self-hosted](https://ganigeorgiev.com/bugstage/bugstage).
+  Written in Go, distributed as a single prebuilt executable, under MIT license.
++ [git-cow](https://github.com/gabrielkoerich/git-cow)
+  ([docs](https://docs.rs/git-cow/)) is a tool to manage worktrees
+  that share files through copy-on-write clones (APFS, XFS, btrfs).
+  `git-cow` keeps one extra checkout of each repository
+  and makes every new worktree a Copy-on-Write (CoW) clone of it.
+  Written in Rust, under MIT license.
+    + Compare [Parhel](https://github.com/myrk-kale/parhel),
+      a small Git extension in Rust that creates worktrees using copy-on-write (CoW).
+      It was mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
+    + Compare [Riftri](https://riftri.dev/) - Lightweight Git workspaces for parallel development,
+      using native copy-on-write backends, also written in Rust.
+      It was mentioned in [Git Rev News Edition #139](https://git.github.io/rev_news/2026/09/30/edition-139/).
+    + Compare [Copy-on-write git worktrees](https://commaok.xyz/post/git-cow-worktrees/) by Josh Bleecher Snyder,
+      about creating `git-cow-worktree`, a drop-in replacement for `git worktree add`
+      that uses copy-on-write for the worktrees.  Written in Go.
+      It was mentioned in [Git Rev News Edition #135](https://git.github.io/rev_news/2026/05/31/edition-135/).
+    + See also [Zit](https://getzit.org/), a Git extension
+      for many developers and coding agents changing one repository at the same time,
+      with copy-on-write workspaces instead of worktrees,
+      changes checked against what landed meanwhile, and each change's reason kept.
+    + But please note that [Git worktrees are not an isolation boundary for coding agents](https://fletch.sh/blog/git-worktrees-vs-clones-for-ai-agents/),
+      as written by by Alex Chaplinsky on Fletch Blog, mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/)
+:      and that [Worktrees do not remove the collision. They move it to merge time.](https://foremerge.com/blog/worktrees-move-the-collision-to-merge-time/),
+      as said by Nick Woodhead on Foremerge Blog, mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
++ [Clove](https://clove.fast/) - Copy-on-write git worktrees with dependencies already installed.
+  Supports macOS and Linux.
+  Mentions [Grove](https://github.com/chrisbanes/grove),
+  [Rift](https://github.com/anomalyco/rift), and
+  [worktrunk](https://github.com/max-sixty/worktrunk) as inspirations.
+  Written in Rust and TypeScript, under MIT license.
++ [Gnomon](https://www.bitsinfra.com/gnomon) ([docs](https://gnomon.bitsinfra.com/))
+  is a PostgreSQL extension that gives your database branches, history, merges and undo.
+  Intended to give each AI agent its own branch of your real database,
+  as nothing more than a connection string.
+  Every branch comes with a diff: each row and field it changed, before and after.
+  Gnomon runs inside the Postgres you already have:
+  one extension, no copies, no second database.
+  Written mainly in PL/pgSQL, under PostgreSQL License.
+    + Compare [https://www.infoq.com/news/2023/11/DoltgreSQL-git-for-data-postgres/](https://www.dolthub.com/blog/2023-11-01-announcing-doltgresql/)
+      and [Git-for-Data, Version-Controlled Database Dolt Gets PostgreSQL-Flavor](https://www.infoq.com/news/2023/11/DoltgreSQL-git-for-data-postgres/),
+      both mentioned in [Git Rev News Edition #105](https://git.github.io/rev_news/2023/11/30/edition-105/);<br>
+      [Dolt](https://github.com/dolthub/dolt), a version-controlled database,
+      was first mentioned in [Git Rev News Edition #62](https://git.github.io/rev_news/2020/04/23/edition-62/).
+    + Contrast [Git in Postgres](https://nesbitt.io/2026/02/26/git-in-postgres.html) by Andrew Nesbitt,
+      mentioned in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)
+      (which is about using SQL database as Git backend).
++ [Git Krill](https://jean-roland.github.io/git-krill/) is a lean desktop git client
+  for Linux, Windows and macOS, with a clean interface, power features included,
+  from interactive rebase to pull requests.  Runs already installed `git` under the hood.
+  Written in Rust and TypeScript using the [Tauri](https://v2.tauri.app/) application framework.
+  Under MIT license.
++ [Mergeon](https://github.com/Spilveru/mergeon) is a fast, GPU-accelerated desktop Git client
+  written in Rust with [GPUI](https://www.gpui.rs/).
+  It offers fast, native, keyboard-friendly Git workflows inspired by Fork.
+  Supports Linux, Windows, and macOS.  Under GPL-3.0 license.
++ [Clockoli](https://clockoli.com/) is a free, open-source time tracker
+  with GitHub as the backend. Track time spent on GitHub issues, pull requests,
+  or on any website with a browser extension (currently only Chrome extension
+  is in the Chrome Web Store, the Firefox & Safari extenssions are in preview:
+  can be manual installed from a Clockoli's GitHub release).
+  You can keep personal work in your own repo,
+  or track together with your team in a shared one.
+  Written in JavaScript, under GPL-3.0 license.
+    + Compare [Timeglass](https://github.com/timeglass/glass),
+      a tool providing automated time tracking for Git repositories,
+      which uses hooks and file monitoring.  Written in Go, under MPL-2.0 license.
+      _Deprecated._  It was mentioned in [Git Rev News Edition #4](https://git.github.io/rev_news/2015/06/03/edition-4/).
+    + Compare [Git Time Metric (GTM)](https://github.com/git-time-metric/gtm):
+      Simple, seamless, lightweight time tracking for Git.  Consists of
+      a plugin for your favorite editor and the `gtm` command line utility.
+      The time metrics are stored locally with the git repository
+      as git notes, and can be pushed to the remote repository.
+      Written in Go, under MIT license.  _Not actively developed._
+      It was mentioned in [Git Rev News Edition #18](https://git.github.io/rev_news/2016/08/17/edition-18/).
++ [klog](https://klog.jotaen.net/) is is a plain-text file format
+  and a command line tool for time tracking.
+  You can store `*.klg` files in a git repository.
+  Written in Go, under MIT license.
 
 
 ## Releases
