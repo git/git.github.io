@@ -405,13 +405,13 @@ __Light reading__
 + [Run Spindle CI in your Namespace workspace](https://tangled.org/blog/namespace-engine/)
   by Anirudh on Tangled Blog, continues series of articles about CI for Tangled
   ([Tangled](https://tangled.org/) is a social-enabled Git collaboration platform
-  built on top of AT Protocol / ATProto, which was first mentioned
+  built on top of AT Protocol / atproto, which was first mentioned
   in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/)):
     + [Run your own CI]() by oppi.li on Tangled Blog,
       mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/).
     + [Tangled CI runs on microVMs](https://blog.tangled.org/spindle-microvm/) by ptr.pet on Tangled blog,
       mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
-    + [introducing spindle](https://blog.tangled.sh/ci) by Anirudh & Akshay on Tangled blog,
+    + [Introducing spindle](https://blog.tangled.sh/ci) by Anirudh & Akshay on Tangled blog,
       mentioned in [Git Rev News Edition #126](https://git.github.io/rev_news/2025/08/31/edition-126/).
 + [TODOs JJ Style](https://bwc9876.dev/blog/jj_todo/) by Ben C on Bwc9876\.dev,
   where he uses empty changes all starting from a "TODO base" for TODO entries,
@@ -479,7 +479,7 @@ __Light reading__
   by Michael Bacarella: a story from his time on Google's source tools team
   about why Google's monorepo never moved to Git.
 + [Optimizing reference deletions in Git](https://nayak.im/posts/optimizing-reference-deletion/)
-  for repositories that use files backend (rather than [reftable backend](https://about.gitlab.com/blog/whats-new-in-git-2-45-0/#reftables-a-new-backend-for-storing-references)).
+  for repositories that use the files backend (rather than the [reftable backend](https://about.gitlab.com/blog/whats-new-in-git-2-45-0/#reftables-a-new-backend-for-storing-references)).
   Written by Karthik Nayak on his blog
   (works at GitLab on the [Git team](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/git/)).
 + [How to Rename a Git Branch (Local and Remote)](https://markodenic.com/git-rename-branch/)
@@ -541,11 +541,11 @@ __Git tools and sites__
   See also [Gitmoap, GitHub and GitLab, side by side.](https://gitmoap.com/#compare).
 + [BugStage](https://bugstage.dev/) is a Git web server and discussions board
   for single-maintainers.  Note that BugStage is a side-project of its author,
-  there are no "Pull requests", no CI/CD support out of the box, and currently
+  there are no "pull requests", no CI/CD support out of the box, and currently
   no exposed Git hooks.  It is still very experimental and many things may change or break.
   It is [self-hosted](https://ganigeorgiev.com/bugstage/bugstage).
   Written in Go, distributed as a single prebuilt executable, under MIT license.
-+ [tsgit](https://github.com/kevindurb/tsgit) is a git forge for your [tailnet](https://tailscale.com/docs/concepts/tailnet).
++ [tsgit](https://github.com/kevindurb/tsgit) is a Git forge for your [tailnet](https://tailscale.com/docs/concepts/tailnet).
   No accounts, no public write, no TLS setup.
   Every peer that reaches tsgit is already authenticated by Tailscale;
   tsgit uses that identity to decide who can read and write,
@@ -553,11 +553,11 @@ __Git tools and sites__
   Written in Go, no license provided.
 + [yumak](https://git.klbr.net/ptr.pet/yumak) (_ball of yarn_ in Turkish)
   is a [Tangled](https://tangled.org/) knot with no daemon on the read path.
-  yumak only runs when something changes, compiling your git repos and atproto records
+  yumak only runs when something changes, compiling your Git repos and atproto records
   into immutable files that nginx serves straight from disk.  Self-hosted.
   Written in Rust, under AGPL-3.0 license.
     + [Tangled](https://tangled.org/) is a decentralized code hosting and collaboration platform
-      built on top of AT Protocol / ATProto (that underpins BlueSky), which was first mentioned
+      built on top of AT Protocol / atproto (that underpins BlueSky), which was first mentioned
       in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/).
 + [git-cow](https://github.com/gabrielkoerich/git-cow)
   ([docs](https://docs.rs/git-cow/)) is a tool to manage worktrees
@@ -582,17 +582,17 @@ __Git tools and sites__
       with copy-on-write workspaces instead of worktrees,
       changes checked against what landed meanwhile, and each change's reason kept.
     + But please note that [Git worktrees are not an isolation boundary for coding agents](https://fletch.sh/blog/git-worktrees-vs-clones-for-ai-agents/),
-      as written by by Alex Chaplinsky on Fletch Blog, mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/)
+      as written by by Alex Chaplinsky on Fletch Blog, mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/),
 :     and that [Worktrees do not remove the collision. They move it to merge time.](https://foremerge.com/blog/worktrees-move-the-collision-to-merge-time/),
       as said by Nick Woodhead on Foremerge Blog, mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
-+ [Clove](https://clove.fast/) - Copy-on-write git worktrees with dependencies already installed.
++ [Clove](https://clove.fast/) - Copy-on-write Git worktrees with dependencies already installed.
   Supports macOS and Linux.
   Mentions [Grove](https://github.com/chrisbanes/grove),
   [Rift](https://github.com/anomalyco/rift), and
   [worktrunk](https://github.com/max-sixty/worktrunk) as inspirations.
   Written in Rust and TypeScript, under MIT license.
 + [Gitfold](https://github.com/pkukielka/gitfold): Mount every branch and every commit
-  of your git repository as a folder. No checkout, no copying, ready in about a second.
+  of your Git repository as a folder. No checkout, no copying, ready in about a second.
   Built for coding agents and code review on big monorepos.
   Give every agent its own branch and every reviewer any revision, side by side,
   without `git worktree add` copying gigabytes for each one.
@@ -620,18 +620,18 @@ __Git tools and sites__
       was first mentioned in [Git Rev News Edition #62](https://git.github.io/rev_news/2020/04/23/edition-62/).
     + Contrast [Git in Postgres](https://nesbitt.io/2026/02/26/git-in-postgres.html) by Andrew Nesbitt,
       mentioned in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)
-      (which is about using SQL database as Git backend).
+      (which is about using an SQL database as Git backend).
 + [Model Identification hook for Git Commits](https://github.com/orsenthil/git-hook-model-identification)
   is a Git hook enforcing AI model self-identification in commit messages.
   Humans skip the check with `GIT_HUMAN_COMMIT=1 git commit ...`.
-  Written as bash shell script, under Apache 2.0 license.
+  Written as Bash shell script, under Apache 2.0 license.
 + [KeepPlain](https://keepplain.com/) is a plugin for Claude Code, Codex, Cursor and 14 more coding agents.
   It keeps your sessions from every agent as private drafts.
   The next session finds what you already solved, follows the corrections you already made,
   and shows which conversation wrote a line, offering
   [git blame for agent sessions](https://keepplain.com/blame).
   Free for personal use.  Written in JavaScript, under MIT license.
-+ [Git Krill](https://jean-roland.github.io/git-krill/) is a lean desktop git client
++ [Git Krill](https://jean-roland.github.io/git-krill/) is a lean desktop Git client
   for Linux, Windows and macOS, with a clean interface, power features included,
   from interactive rebase to pull requests.  Runs already installed `git` under the hood.
   Written in Rust and TypeScript using the [Tauri](https://v2.tauri.app/) application framework.
@@ -666,7 +666,7 @@ __Git tools and sites__
       mentioned in passing in [Edition #104](https://git.github.io/rev_news/2023/10/31/edition-104/),
       which also seems not to be actively developed.
 + [GitVantage](https://github.com/rocketraman/gitvantage/): Desktop dashboard that
-  keeps every git repository you care about on one screen — so nothing you're working
+  keeps every Git repository you care about on one screen — so nothing you're working
   on quietly drifts out of sync, goes stale, or sits with uncommitted work you forgot
   about. Think about it like a continous "git status" over everything.
   Written in Kotlin with [Compose Multiplatform Desktop](https://kotlinlang.org/compose-multiplatform/)
@@ -674,9 +674,9 @@ __Git tools and sites__
 + [OmniDiff](https://github.com/ivankovic/omnidiff): Fast, robust, accurate content-aware diffing.
   Supports code in 26 languages, images, fonts, PDFs, archives, and more.
   [See it in the browser](https://ivankovic.github.io/omnidiff/showcase/).
-  Written in Rust, under AGPL-3.0 license, with an option for commercial license.
+  Written in Rust, under AGPL-3.0 license, with an option for commercial licensing.
     + Compare with [Difftastic](https://difftastic.wilfred.me.uk/),
-      a structural diff tool that understands syntax which supports over 30 programming languages,
+      a structural diff tool that understands syntax and supports over 30 programming languages,
       which was first mentioned in [Git Rev News Edition #86](https://git.github.io/rev_news/2022/04/30/edition-86/),
       and most recently in [Edition #134](https://git.github.io/rev_news/2026/04/30/edition-134/).
     + Compare with [DiffLens](https://www.difflens.com/)
@@ -699,25 +699,25 @@ __Git tools and sites__
   amending, splitting and reordering — without ever switching branches.
   It is inspired by [Jujutsu](https://jj-vcs.dev/) and [GitButler](https://gitbutler.com/).
   Written in Rust, under MIT license.
-+ [enmetu](https://codefloe.com/fluado/enmetu) is a auto-commit tool that
-  commits and syncs a git working tree automatically.
++ [enmetu](https://codefloe.com/fluado/enmetu) is an auto-commit tool that
+  commits and syncs a Git working tree automatically.
   You can run it inside a repository: it commits after you stop editing,
   rebases onto the upstream, pushes, and pulls new commits.
   It tries to avoid problems with [other auto-commit tools](https://codefloe.com/fluado/enmetu/src/branch/main/docs/comparison.md).
   Written in TypeScript, under MIT license.
 + [Editorconfig-Checker](https://editorconfig-checker.github.io/) is a tool
-  A tool to verify that your files are in harmony with your [.editorconfig](https://editorconfig.org/).
+  to verify that your files are in harmony with your [.editorconfig](https://editorconfig.org/).
   Written in Go, under MIT license.
-    + [EditorConfig](https://editorconfig.org/), which is a file format and a collection of editor's plugins,
+    + [EditorConfig](https://editorconfig.org/), which is a file format and a collection of editor plugins,
       and which helps maintain consistent coding styles for multiple developers
       working on the same project across various editors and IDEs,
       was mentioned in passing in [Git Rev News Edition #44](https://git.github.io/rev_news/2018/10/24/edition-44/).
 + [Clockoli](https://clockoli.com/) is a free, open-source time tracker
-  with GitHub as the backend. Track time spent on GitHub issues, pull requests,
-  or on any website with a browser extension (currently only Chrome extension
-  is in the Chrome Web Store, the Firefox & Safari extenssions are in preview:
-  can be manual installed from a Clockoli's GitHub release).
-  You can keep personal work in your own repo,
+  with GitHub as backend. Track time spent on GitHub issues, pull requests,
+  or on any website with a browser extension (currently only the Chrome extension
+  is in the Chrome Web Store, the Firefox & Safari extensions are in preview;
+  they can be manually installed from a Clockoli's GitHub release).
+  You can keep personal work in your own repo
   or track together with your team in a shared one.
   Written in JavaScript, under GPL-3.0 license.
     + Compare [Timeglass](https://github.com/timeglass/glass),
@@ -727,13 +727,13 @@ __Git tools and sites__
     + Compare [Git Time Metric (GTM)](https://github.com/git-time-metric/gtm):
       Simple, seamless, lightweight time tracking for Git.  Consists of
       a plugin for your favorite editor and the `gtm` command line utility.
-      The time metrics are stored locally with the git repository
-      as git notes, and can be pushed to the remote repository.
+      The time metrics are stored locally with the Git repository
+      as Git notes, and can be pushed to the remote repository.
       Written in Go, under MIT license.  _Not actively developed._
       It was mentioned in [Git Rev News Edition #18](https://git.github.io/rev_news/2016/08/17/edition-18/).
 + [klog](https://klog.jotaen.net/) is is a plain-text file format
   and a command line tool for time tracking.
-  You can store `*.klg` files in a git repository.
+  You can store `*.klg` files in a Git repository.
   Written in Go, under MIT license.
 + [gh-pull](https://github.com/shiqicao/gh-pull) is a GitHub CLI extension
   for reviewers working across repositories. Its local browser dashboard
