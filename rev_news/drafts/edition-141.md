@@ -341,6 +341,47 @@ __Various__
 
 
 __Light reading__
++ [The Contributor Pledge: A public commitment to respect maintainers' time and attention](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
+  by Andrew Nesbitt on his blog;<br>
+  [How to Respectfully Contribute to Open Source](https://dev.to/opensourcepledge/how-to-respectfully-contribute-to-open-source-cbh)
+  by Vlad Miricioiu for Open Source Pledge on DEV\.to;<br>
+  these posts led to [The Contributor Pledge](https://contributorpledge.com/) site.
++ [Accelerating development for massive Git repositories](https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/)
+  by The Android ABFS Team on Google for Developers blog:
+  compare [The Story of Scalar](https://blog.github.com/open-source/git/the-story-of-scalar/)
+  by Derick Stolee from [Git Rev News Edition #92](https://git.github.io/rev_news/2022/10/26/edition-92/).
++ [Aspen: scaling agentic commits beyond what Git was built for](https://folsom.ai/blog/aspen#)
+  by By The Folsom AI team, about [Aspen](https://github.com/reason-machines/aspen).
+  Compare:
+    + [Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai/)
+      about _Pando_, OpenAI’s Git backend.
+    + [Git at any scale](https://cursor.com/blog/git-at-any-scale)
+      about _[Origin](https://cursor.com/origin)_ by Cursor, which was mentioned
+      in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/),
+    + [Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)
+      about _Scion_, their in-house version control system,
+      which was mentioned in the [previous edition](https://git.github.io/rev_news/2026/10/31/edition-140/)
+      (together with posts calling for Scion being inspired by Mononoke,
+      which is a server build for Meta's [Sapling](https://sapling-scm.com/)),
+    + [A Git Forge Without a Center](https://entire.com/blog/a-git-forge-without-a-center),
+      about _[Entire](https://entire.io/)_,
+      also mentioned in the previous edition.
+    + [Everyone is doing Git on S3 wrong](https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong),
+      about _[Enroute](https://enroute.sh/)_,
+      also mentioned in the previous edition.
++ [Entire's Trail vs the pull request: what the agent-first git forge changes and where it sits next to GitHub](https://stackness.dev/blog/entire-git-forge-trail-vs-pull-request-what-changes-and-what-stays)
+  by Sergei Gordeichuk on Stackness.
+  [Entire](https://entire.io/), which is a Git forge for agent-human collaboration,
+  was first mentioned in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)
+  (a note about launching Entire),
+  and then the [previous edition](https://git.github.io/rev_news/2026/10/31/edition-140/)
+  mentioned [A Git Forge Without a Center](https://entire.com/blog/a-git-forge-without-a-center) by Georg Friedrich, about launching Entire.
++ [Source Control From Hell](https://frantic.im/git/):
+  a bit of pre version control history by Alex Kotliarskyi.
++ [How to Rename a Git Branch (Local and Remote)](https://markodenic.com/git-rename-branch/)
+  by Marko Denic on his blog.
++ [Anatomy of a Git pre-commit Hook](https://georgestocker.com/2019/10/31/anatomy-of-a-git-pre-commit-hook/)
+  by George Stocker on his blog (2019).
 
 
 __Newsletters__
@@ -360,6 +401,12 @@ __Easy watching__
 
 
 __Git tools and sites__
++ [Gitmoap](https://gitmoap.com/) is an EU-hosted platform (software forge)
+  for hosting code, doing code reviews, tracking work, and shipping to production.
+  Gitmoap is a proof of concept, built and run by one person.
+  It’s free while it’s a beta, and it comes without guarantees:
+  no uptime commitment, no certifications (and no source code).<br>
+  See also [Gitmoap, GitHub and GitLab, side by side.](https://gitmoap.com/#compare).
 
 
 ## Releases
