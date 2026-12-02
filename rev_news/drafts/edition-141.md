@@ -359,6 +359,12 @@ __Light reading__
       mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
     + [introducing spindle](https://blog.tangled.sh/ci) by Anirudh & Akshay on Tangled blog,
       mentioned in [Git Rev News Edition #126](https://git.github.io/rev_news/2025/08/31/edition-126/).
++ [TODOs JJ Style](https://bwc9876.dev/blog/jj_todo/) by Ben C on Bwc9876\.dev,
+  where he uses empty changes all starting from a "TODO base" for TODO entries,
+  with changes descriptions providing the task (with a trick to make them private).
+    + [Jujutsu (`jj`)](https://jj-vcs.github.io/) is a Git-compatible version control system written in Rust,
+      which was first mentioned in [Git Rev News Edition #85](https://git.github.io/rev_news/2022/03/31/edition-85/),
+      and most recently in [Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
 + [Accelerating development for massive Git repositories](https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/)
   by The Android ABFS Team on Google for Developers blog:
   compare [The Story of Scalar](https://blog.github.com/open-source/git/the-story-of-scalar/)
@@ -382,6 +388,13 @@ __Light reading__
     + [Everyone is doing Git on S3 wrong](https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong),
       about _[Enroute](https://enroute.sh/)_,
       also mentioned in the previous edition.
++ [From Minutes to Seconds: How GHS Optimizes Large-Scale Git Performance](https://gitenterprise.me/2026/03/26/from-minutes-to-seconds-how-ghs-optimizes-large-scale-git-performance/)
+ and
+  [30,000 Merges a Day Isn’t the End of Git: Scaling Version Control Without Reinventing the Wheel](https://gitenterprise.me/2026/11/16/30000-merges-a-day-isnt-the-end-of-git-scaling-version-control-without-reinventing-the-wheel/)
+  by Daniele Sassoli on GerritForge Blog,
+  about _[GHS (Git-at-High-Speed)](https://www.gerritforge.com/ghs.html)_.
++ [Scion – Is Git's End Near?](https://elszczepano.substack.com/p/scion-is-gits-end-near)
+  by Dominik Szczepaniak (@elszczepano) on his blog.
 + [Entire's Trail vs the pull request: what the agent-first git forge changes and where it sits next to GitHub](https://stackness.dev/blog/entire-git-forge-trail-vs-pull-request-what-changes-and-what-stays)
   by Sergei Gordeichuk on Stackness.
   [Entire](https://entire.io/), which is a Git forge for agent-human collaboration,
@@ -389,10 +402,20 @@ __Light reading__
   (a note about launching Entire),
   and then the [previous edition](https://git.github.io/rev_news/2026/10/31/edition-140/)
   mentioned [A Git Forge Without a Center](https://entire.com/blog/a-git-forge-without-a-center) by Georg Friedrich, about launching Entire.
++ [The session page and the commit page: AI blame from both sides](https://getorigin.io/blog/session-page-commit-page-ai-blame)
+  by Artem Dolobanko on Origin blog.
++ [git blame, but for conversations](https://www.staycaffeinated.com/2026/11/09/git-blame-for-conversations)
+  by Mike on ☕ Stay Caffeinated;
+  mentions his experimental [loch](https://github.com/ness-dev/loch) tool (currently Claude Code only).
++ [Agents need an undo button](https://zydra.sh/articles/agents-need-an-undo-button/)
+  by Hasan Madi on Zydra blog.
 + [Source Control From Hell](https://frantic.im/git/):
   a bit of pre version control history by Alex Kotliarskyi.
 + [How to Rename a Git Branch (Local and Remote)](https://markodenic.com/git-rename-branch/)
   by Marko Denic on his blog.
++ [Abusing Git Trailers for Faster CI/CD](https://jonathannen.com/abusing-git-trailers/)
+  by Jon Williams on his blog;
+  the idea is to mention which CI/CD steps were ran locally in the commit message.
 + [Anatomy of a Git pre-commit Hook](https://georgestocker.com/2019/10/31/anatomy-of-a-git-pre-commit-hook/)
   by George Stocker on his blog (2019).
 
@@ -426,6 +449,14 @@ __Git tools and sites__
   no exposed Git hooks.  It is still very experimental and many things may change or break.
   It is [self-hosted](https://ganigeorgiev.com/bugstage/bugstage).
   Written in Go, distributed as a single prebuilt executable, under MIT license.
++ [yumak](https://git.klbr.net/ptr.pet/yumak) (_ball of yarn_ in Turkish)
+  is a [Tangled](https://tangled.org/) knot with no daemon on the read path.
+  yumak only runs when something changes, compiling your git repos and atproto records
+  into immutable files that nginx serves straight from disk.  Self-hosted.
+  Written in Rust, under AGPL-3.0 license.
+    + [Tangled](https://tangled.org/) is a decentralized code hosting and collaboration platform
+      built on top of AT Protocol / ATProto (that underpins BlueSky), which was first mentioned
+      in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/).
 + [git-cow](https://github.com/gabrielkoerich/git-cow)
   ([docs](https://docs.rs/git-cow/)) is a tool to manage worktrees
   that share files through copy-on-write clones (APFS, XFS, btrfs).
@@ -456,6 +487,13 @@ __Git tools and sites__
   [Rift](https://github.com/anomalyco/rift), and
   [worktrunk](https://github.com/max-sixty/worktrunk) as inspirations.
   Written in Rust and TypeScript, under MIT license.
++ [Gitfold](https://github.com/pkukielka/gitfold): Mount every branch and every commit
+  of your git repository as a folder. No checkout, no copying, ready in about a second.
+  Built for coding agents and code review on big monorepos.
+  Give every agent its own branch and every reviewer any revision, side by side,
+  without `git worktree add` copying gigabytes for each one.
+  _Linux only_ (FUSE (kernel 5.1+), no root), requires `git` installed.
+  Written in Rust, dual licensed under Apache 2.0 and MIT license, at your option.
 + [Gnomon](https://www.bitsinfra.com/gnomon) ([docs](https://gnomon.bitsinfra.com/))
   is a PostgreSQL extension that gives your database branches, history, merges and undo.
   Intended to give each AI agent its own branch of your real database,
@@ -472,6 +510,16 @@ __Git tools and sites__
     + Contrast [Git in Postgres](https://nesbitt.io/2026/02/26/git-in-postgres.html) by Andrew Nesbitt,
       mentioned in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)
       (which is about using SQL database as Git backend).
++ [Model Identification hook for Git Commits](https://github.com/orsenthil/git-hook-model-identification)
+  is a Git hook enforcing AI model self-identification in commit messages.
+  Humans skip the check with `GIT_HUMAN_COMMIT=1 git commit ...`.
+  Written as bash shell script, under Apache 2.0 license.
++ [KeepPlain](https://keepplain.com/) is a plugin for Claude Code, Codex, Cursor and 14 more coding agents.
+  It keeps your sessions from every agent as private drafts.
+  The next session finds what you already solved, follows the corrections you already made,
+  and shows which conversation wrote a line, offering
+  [git blame for agent sessions](https://keepplain.com/blame).
+  Free for personal use.  Written in JavaScript, under MIT license.
 + [Git Krill](https://jean-roland.github.io/git-krill/) is a lean desktop git client
   for Linux, Windows and macOS, with a clean interface, power features included,
   from interactive rebase to pull requests.  Runs already installed `git` under the hood.
