@@ -335,7 +335,9 @@ welcome your thoughts and feedback!_
   architecture has also improved significantly. It's definitely worth
   it!
 
+
 ## Other News
+
 __Events__
 + The [2026 Gerrit User Summit](https://gus26.gerritforge.com/)
   took place on November 9-10 at the Google offices in Sunnyvale, California, USA,
@@ -372,6 +374,27 @@ __Light reading__
   [How to Respectfully Contribute to Open Source](https://dev.to/opensourcepledge/how-to-respectfully-contribute-to-open-source-cbh)
   by Vlad Miricioiu for Open Source Pledge on DEV\.to;<br>
   these posts led to [The Contributor Pledge](https://contributorpledge.com/) site.
++ [We tested the top Google answer for 29 developer errors](https://codeprofs.com/research/top-fix-test/)
+  by Code Profs Staff on Code Profs.
+  Eight of the errors are Git errors, tested on Git 2.43:
+  [detached HEAD](https://codeprofs.com/git/detached-head/),
+  [non-fast-forward](https://codeprofs.com/git/push-rejected-non-fast-forward/),
+  [refusing to merge unrelated histories](https://codeprofs.com/git/refusing-to-merge-unrelated-histories/),
+  [remote origin already exists](https://codeprofs.com/git/remote-origin-already-exists/),
+  [refspec does not match](https://codeprofs.com/git/src-refspec-does-not-match/),
+  [merge conflict](https://codeprofs.com/git/merge-conflict/),
+  [rebase conflict](https://codeprofs.com/git/rebase-conflict/),
+  [not a git repository](https://codeprofs.com/git/not-a-git-repository/).
+  Four of those top answers worked as written and three needed a change:
+  two assume `master` where a new repository may use `main` (or the reverse)
+  and the `git mergetool` answer needs a merge tool configured first.
+  The top answer for "push rejected (non-fast-forward)" didn't fix the error,
+  because it rebases the branch onto itself instead of onto `origin/<branch>`.
+    + See also [thefuck](https://github.com/nvbn/thefuck),
+      a command line application which corrects your previous console command
+     (for example Git command) if you made an error (like typos in command name),
+     and it didn’t do what you wanted; the tool was first mentioned
+     in [Git Rev News Edition #101](https://git.github.io/rev_news/2023/07/31/edition-101/).
 + [Run Spindle CI in your Namespace workspace](https://tangled.org/blog/namespace-engine/)
   by Anirudh on Tangled Blog, continues series of articles about CI for Tangled
   ([Tangled](https://tangled.org/) is a social-enabled Git collaboration platform
