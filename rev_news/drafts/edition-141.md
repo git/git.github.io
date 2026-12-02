@@ -676,6 +676,13 @@ __Git tools and sites__
   and a command line tool for time tracking.
   You can store `*.klg` files in a git repository.
   Written in Go, under MIT license.
++ [gh-pull](https://github.com/shiqicao/gh-pull) is a GitHub CLI extension
+  for reviewers working across repositories. Its local browser dashboard
+  draws lines between pull requests whose branches depend on each other,
+  so a reviewer can find the base of a stack before reading the next diff.
+  A failed CI badge links directly to the failing job.
+  You can [watch the demo](https://youtu.be/4LBga5H5Wwk) on YouTube.
+  Written in JavaScript, under MIT license.
 + [jj in 3D](https://brajeshwar.com/misc/jj/#1):
   a browser-based visual and interactive way to learn
   [Jujutsu](https://jj-vcs.github.io/) version control, one command at a time.
