@@ -342,9 +342,22 @@ __Various__
 
 __Light reading__
 
+
+__Newsletters__
++ [This Week in Source Control: 4 November 2026](https://nesbitt.io/2026/11/04/this-week-in-source-control.html)
+  by Andrew Nesbitt.
++ [This Week in Source Control: 11 November 2026](https://nesbitt.io/2026/11/11/this-week-in-source-control.html)
+  by Andrew Nesbitt.
++ [This Week in Source Control: 18 November 2026](https://nesbitt.io/2026/11/18/this-week-in-source-control.html)
+  by Andrew Nesbitt.
++ [This Week in Source Control: 25 November 2026](https://nesbitt.io/2026/11/25/this-week-in-source-control.html)
+  by Andrew Nesbitt.
+
+
 <!---
 __Easy watching__
 -->
+
 
 __Git tools and sites__
 
