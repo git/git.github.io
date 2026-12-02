@@ -48,7 +48,7 @@ bypasses even a corrupted default file without opening it.
 When `git blame --ignore-revs-file` and the `blame.ignoreRevsFile`
 configuration variable were
 [introduced in 2019](https://lore.kernel.org/git/20190515214503.77162-1-brho@google.com/),
-Git deliberately avoided loading any default file. At the time the
+Git deliberately avoided loading any default file. At the time, the
 feature was new, so avoiding unexpected I/O and attribution shifts
 took priority. Over the following years, however, committing a
 `.git-blame-ignore-revs` file at the repository root became a de facto
@@ -69,8 +69,8 @@ Reading from the working tree would diverge from hosting sites whenever an
 untracked file or uncommitted local edits existed, whereas always reading
 the `HEAD:.git-blame-ignore-revs` blob would match forges in both bare and
 non-bare repositories and avoid `lstat()` checks. Second, Junio warned that
-auto-loading an upstream-controlled file introduces a new threat vector
-as before this change, `blame.ignoreRevsFile` came only from trusted
+auto-loading an upstream-controlled file introduces a new threat vector.
+Before this change, `blame.ignoreRevsFile` came only from trusted
 configuration, so somebody had to "audit the parser for these files ...
 and ensure that the implementation is truly secure."
 
@@ -98,7 +98,7 @@ switched `git_blame_config()` from `string_list_insert()` to
 `string_list_append()` to preserve ordering.
 
 Reviewing patch 1 of version 2, Junio doubted that embedded NUL bytes
-had security implications. Though since malformed lines already call
+had security implications, though, since malformed lines already call
 `die()`, rejecting them might be fine. But he welcomed the
 partial-clone and shallow protection in `peel_to_commit_oid()`. Ravi
 replied that the NUL check was for consistency with rejecting other
@@ -108,7 +108,7 @@ On patch 2 of version 2, Junio questioned the `Helped-by:` trailers
 carried over from the earlier thread, asked why `parse_oidset_line()`
 was not extracted in patch 1, and noticed that
 `parse_default_ignore_revs_blob()` referenced `the_repository` even
-though `sb->repo` was already available.  Eric replied to Junio that
+though `sb->repo` was already available. Eric replied to Junio that
 his input from the old thread had been only minor style fixups, while
 Ravi explained what each reviewer had contributed (Phillip on the
 rationale when `--ignore-revs-file` was introduced, Kristoffer on the
@@ -192,7 +192,7 @@ release.
 ## Developer Spotlight: Tian Yuchen
 
 _Editor’s note: This edition features a retrospective interview with a
-contributor who contributed to Git through a mentoring program. We hope
+contributor who worked on Git through a mentoring program. We hope
 the reflections shared by the GSoC contributor will provide an
 insightful perspective that benefits the community. As always, we
 welcome your thoughts and feedback!_
