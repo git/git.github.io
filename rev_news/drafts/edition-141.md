@@ -336,6 +336,22 @@ welcome your thoughts and feedback!_
   it!
 
 ## Other News
+__Events__
++ The [2026 Gerrit User Summit](https://gus26.gerritforge.com/)
+  took place on November 9-10 at the Google offices in Sunnyvale, California, USA,
+  together with the JJ Mini Summit co-hosted with the Jujutsu community.
+  You can watch [the Gerrit talks](https://www.youtube.com/playlist?list=PLW9C5Maa_e8A)
+  and [the JJ talks](https://www.youtube.com/playlist?list=PLKi2Y2MaJjBw) on YouTube.
+  The [schedule](https://gus26.gerritforge.com/schedule.html),
+  [talks](https://gus26.gerritforge.com/talks.html) and
+  [speakers](https://gus26.gerritforge.com/speakers.html) pages
+  remain available for reference.<br>
+  The major announcements were:
+    + [Cloud-JJ native storage backend for JJ](https://youtube.com/playlist?list=PLKi2Y2MaJjBw&si=YjQkpSUn2g-UkdmK)
+    + [New Apache-Cassandra pluggable object database backend for JGit](https://youtu.be/72b2L6rbgmM?si=ulYGZ9VcB-jZ0vkQ)
+    + [Agentic Development with Gerrit](https://youtu.be/NKE8ysG_lNg?si=Bc6esZEML9xW3OFe)
+    + [Creating a brand-new Gerrit UI at HRT](https://youtu.be/Rj-jyTkLYVw?si=6hXIO1XlqdT_Gc8R)
+
 
 __Various__
 + [Codeberg.org domain suspension on 2026-11-18: investigations and post-mortems](https://codeberg.org/Codeberg/changelog/issues/7#issuecomment-28100157)
