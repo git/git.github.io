@@ -575,6 +575,8 @@ __Git tools and sites__
       about creating `git-cow-worktree`, a drop-in replacement for `git worktree add`
       that uses copy-on-write for the worktrees.  Written in Go.
       It was mentioned in [Git Rev News Edition #135](https://git.github.io/rev_news/2026/05/31/edition-135/).
+    + Compare [Worktrunk](https://worktrunk.dev/), a CLI for Git worktree management,
+      with copy-on-write build caches, mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
     + See also [Zit](https://getzit.org/), a Git extension
       for many developers and coding agents changing one repository at the same time,
       with copy-on-write workspaces instead of worktrees,
@@ -583,8 +585,6 @@ __Git tools and sites__
       as written by by Alex Chaplinsky on Fletch Blog, mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/)
 :     and that [Worktrees do not remove the collision. They move it to merge time.](https://foremerge.com/blog/worktrees-move-the-collision-to-merge-time/),
       as said by Nick Woodhead on Foremerge Blog, mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
-    + Compare [Worktrunk](https://worktrunk.dev/), a CLI for Git worktree management,
-      with copy-on-write build caches, mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
 + [Clove](https://clove.fast/) - Copy-on-write git worktrees with dependencies already installed.
   Supports macOS and Linux.
   Mentions [Grove](https://github.com/chrisbanes/grove),
