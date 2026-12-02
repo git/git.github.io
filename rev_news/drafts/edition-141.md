@@ -340,6 +340,14 @@ welcome your thoughts and feedback!_
 __Various__
 + [Codeberg.org domain suspension on 2026-11-18: investigations and post-mortems](https://codeberg.org/Codeberg/changelog/issues/7#issuecomment-28100157)
   by Otto (@fnetX) as a comment on issue #7 in Codeberg/changelog repository.
++ [Git security vulnerabilities announced](https://blog.github.com/open-source/git/git-security-vulnerabilities-announced-7/)
+  by Elijah Newren (@newren) on GitHub Blog.
+  The fixes are included in Git 2.56.1,
+  with backports to Git 2.55.1, 2.54.1, 2.53.1, 2.52.1, 2.51.3, and 2.50.2.
++ [Git considers voting to determine its LLM policy](https://lwn.net/Articles/1104195/)
+  by Jonathan Corbet on LWN\.net.
++ [Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub](https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html?m=1)
+  by Swati Khandelwal on The Hackers News.
 
 
 __Light reading__
@@ -365,6 +373,14 @@ __Light reading__
     + [Jujutsu (`jj`)](https://jj-vcs.github.io/) is a Git-compatible version control system written in Rust,
       which was first mentioned in [Git Rev News Edition #85](https://git.github.io/rev_news/2022/03/31/edition-85/),
       and most recently in [Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
++ [Announcing `jj-musubi`: live sync for Jujutsu](https://www.serpentine.com/posts/2026/announcing-jj-musubi/)
+  by Bryan O'Sullivan on teideal glic deisbhéalach blog.
++ [Two Dimensional Version Control](https://www.redblobgames.com/blog/2026-09-27-jujutsu-experience/)
+  from Red Blob Games’s Blog.  Uses Jujutsu, but the
+  [project in question](https://github.com/redblobgames/2634-roguelikedev)
+  also offers export to Git.
++ [Inside GitHub’s new Git storage architecture](https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/)
+  by Karthik Raman (@kraman-msft-eng) and Brian Celenza (@bcelenza) on GitHub Blog.
 + [Accelerating development for massive Git repositories](https://developers.googleblog.com/en/accelerating-development-for-massive-git-repositories/)
   by The Android ABFS Team on Google for Developers blog:
   compare [The Story of Scalar](https://blog.github.com/open-source/git/the-story-of-scalar/)
@@ -387,7 +403,9 @@ __Light reading__
       also mentioned in the previous edition.
     + [Everyone is doing Git on S3 wrong](https://enroute.sh/blog/everyone-is-doing-git-on-s3-wrong),
       about _[Enroute](https://enroute.sh/)_,
-      also mentioned in the previous edition.
+      also mentioned in the previous edition.<br>
+      [Scaling horizontally: how we moved beyond Multi-Raft](https://enroute.sh/blog/scaling-horizontally-how-we-moved-beyond-multi-raft),
+      also about _Enroute_.
 + [From Minutes to Seconds: How GHS Optimizes Large-Scale Git Performance](https://gitenterprise.me/2026/03/26/from-minutes-to-seconds-how-ghs-optimizes-large-scale-git-performance/)
  and
   [30,000 Merges a Day Isn’t the End of Git: Scaling Version Control Without Reinventing the Wheel](https://gitenterprise.me/2026/11/16/30000-merges-a-day-isnt-the-end-of-git-scaling-version-control-without-reinventing-the-wheel/)
@@ -411,11 +429,43 @@ __Light reading__
   by Hasan Madi on Zydra blog.
 + [Source Control From Hell](https://frantic.im/git/):
   a bit of pre version control history by Alex Kotliarskyi.
++ [Why Google didn't use Git](https://michael.bacarella.com/2026/11/09/why-google-didnt-use-git/)
+  by Michael Bacarella: a story from his time on Google's source tools team
+  about why Google's monorepo never moved to Git.
++ [Optimizing reference deletions in Git](https://nayak.im/posts/optimizing-reference-deletion/)
+  for repositories that use files backend (rather than [reftable backend](https://about.gitlab.com/blog/whats-new-in-git-2-45-0/#reftables-a-new-backend-for-storing-references)).
+  Written by Karthik Nayak on his blog
+  (works at GitLab on the [Git team](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/git/)).
 + [How to Rename a Git Branch (Local and Remote)](https://markodenic.com/git-rename-branch/)
   by Marko Denic on his blog.
++ [Footguns in git CRLF conversions of text files](https://bef.no/gitcrlf/)
+  by Bjørn Erling Fløtten on his blog.
+  The TL;DR is that you should, among other things,
+  always do `git add --renormalize` whenever you change settings like
+  `core.autocrlf` or anything in the `.gitattributes` file.
 + [Abusing Git Trailers for Faster CI/CD](https://jonathannen.com/abusing-git-trailers/)
   by Jon Williams on his blog;
   the idea is to mention which CI/CD steps were ran locally in the commit message.
++ [Stacked diffs with Maiao](https://entropicthoughts.com/stacked-diffs-with-maiao)
+  by kqr on Entropic Thoughts.
+    + The [community fork of Maiao](https://github.com/runetes/maiao) was first mentiond
+      in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/),
+      and [Maiao](https://github.com/adevinta/maiao) in [Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/).
+    + Stacked diffs were mentioned multiple times,
+      first in [Git Rev News Edition #44](https://git.github.io/rev_news/2018/10/24/edition-44/),
+      and multiple times since.
++ [Migrating from GitHub to Codeberg](https://yorickpeterse.com/articles/migrating-from-github-to-codeberg/)
+  by Yorick Peterse on his blog.
++ [GitHub Actually Fixed SHA Pinning. I Wasn’t Expecting That.](https://www.vaines.org/posts/2026-11-03-github-actually-fixed-sha-pinning/)
+  by Aiden Vaines on his blog.
++ [Lock your GitHub Actions](https://hugovk.dev/blog/2026/lock-github-actions/),
+  a recommendation by Hugo van Kemenade on his blog.
++ [PR Screenshots Don't Eat Your GitHub Repo's 10 GB](https://samwize.com/2026/11/13/github-pr-attachments-dont-count-toward-repo-storage/)
+  by Junda Ong (@samwize) on his blog.
++ [Git commit based reproducible builds with Maven](https://blog.melnib.one/2026/11/01/git-commit-based-reproducible-builds-with-maven/)
+  by Elric on Elric rambles.
++ [Phases: Git for container filesystems, or, what I built after leaving CNCF buildpacks.io](https://goteleport.com/blog/phases-git-for-container-filesystems/)
+  by Stephen Levine on Teleport blog.
 + [Anatomy of a Git pre-commit Hook](https://georgestocker.com/2019/10/31/anatomy-of-a-git-pre-commit-hook/)
   by George Stocker on his blog (2019).
 
@@ -449,6 +499,12 @@ __Git tools and sites__
   no exposed Git hooks.  It is still very experimental and many things may change or break.
   It is [self-hosted](https://ganigeorgiev.com/bugstage/bugstage).
   Written in Go, distributed as a single prebuilt executable, under MIT license.
++ [tsgit](https://github.com/kevindurb/tsgit) is a git forge for your [tailnet](https://tailscale.com/docs/concepts/tailnet).
+  No accounts, no public write, no TLS setup.
+  Every peer that reaches tsgit is already authenticated by Tailscale;
+  tsgit uses that identity to decide who can read and write,
+  so it never runs its own login system.
+  Written in Go, no license provided.
 + [yumak](https://git.klbr.net/ptr.pet/yumak) (_ball of yarn_ in Turkish)
   is a [Tangled](https://tangled.org/) knot with no daemon on the read path.
   yumak only runs when something changes, compiling your git repos and atproto records
@@ -481,6 +537,8 @@ __Git tools and sites__
       as written by by Alex Chaplinsky on Fletch Blog, mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/)
 :      and that [Worktrees do not remove the collision. They move it to merge time.](https://foremerge.com/blog/worktrees-move-the-collision-to-merge-time/),
       as said by Nick Woodhead on Foremerge Blog, mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
+    + Compare [Worktrunk](https://worktrunk.dev/), a CLI for Git worktree management,
+      with copy-on-write build caches, mentioned in [Git Rev News Edition #136](https://git.github.io/rev_news/2026/06/30/edition-136/).
 + [Clove](https://clove.fast/) - Copy-on-write git worktrees with dependencies already installed.
   Supports macOS and Linux.
   Mentions [Grove](https://github.com/chrisbanes/grove),
@@ -529,6 +587,72 @@ __Git tools and sites__
   written in Rust with [GPUI](https://www.gpui.rs/).
   It offers fast, native, keyboard-friendly Git workflows inspired by Fork.
   Supports Linux, Windows, and macOS.  Under GPL-3.0 license.
++ [GerGit](https://github.com/IcaruzSoftware/GerGit) is a fast, native Git client for Linux:
+  commit graph, line-by-line staging, side-by-side diff, interactive rebase,
+  conflict resolver and GitHub/GitLab integration. Inspired by Fork.
+  Written in C#, under GPL-3.0 license.
++ [Git Good (gg)](https://100allora.it/gg/) is a fast, native desktop app for Git.
+  Browse 100,000 commits without a stutter, stage single lines,
+  tidy a branch with an interactive rebase, and undo any rewrite from Recovery.
+  It is in _early release_ stage.  Written in Rust, under Apache 2.0 license.
++ [Ziggity](https://ziggity.dev/) is a fast terminal UI for Git, written in Zig.
+  It allows you to keep your whole Git workflow in one responsive terminal window:
+  stage lines, commit, branch, rebase, inspect history,
+  and review live diffs without waiting on slow operations.
+  Under MIT license.<br>
+  Read also [Ziggity is a Helpful Tool for Power Users Who Still Use Git Manually]()
+  by Sreenath on It's FOSS.
++ [EVC](https://github.com/nihalduri/evc) is a wrapper for Git
+  that exposes easier syntax for the most typical workflows,
+  automatically taking care of Git specifics like committing, staging, rebasing, squashing, etc.
+  Written in Bash, under Apache 2.0 license.
+    + Compare with [Gitless](http://gitless.com/) (result of [a scientific article](http://neverworkintheory.org/2016/09/30/rethinking-git.html)),
+      first mentioned in [Git Rev News Edition #20](https://git.github.io/rev_news/2016/10/19/edition-20/),
+      not actively developed.
+    + Compare with [EasyGit (eg)](https://github.com/dfabulich/easygit),
+      mentioned in passing in [Edition #104](https://git.github.io/rev_news/2023/10/31/edition-104/),
+      which also seems not to be actively developed.
++ [OmniDiff](https://github.com/ivankovic/omnidiff): Fast, robust, accurate content-aware diffing.
+  Supports code in 26 languages, images, fonts, PDFs, archives, and more.
+  [See it in the browser](https://ivankovic.github.io/omnidiff/showcase/).
+  Written in Rust, under AGPL-3.0 license, with an option for commercial license.
+    + Compare with [Difftastic](https://difftastic.wilfred.me.uk/),
+      a structural diff tool that understands syntax which supports over 30 programming languages,
+      which was first mentioned in [Git Rev News Edition #86](https://git.github.io/rev_news/2022/04/30/edition-86/),
+      and most recently in [Edition #134](https://git.github.io/rev_news/2026/04/30/edition-134/).
+    + Compare with [DiffLens](https://www.difflens.com/)
+      (proprietary GitHub app and VS Code extension),
+      which provides language-aware semantic diffs for GitHub Pull Requests,
+      adding them as a comment to the pull request.
+      It was mentioned in [Git Rev News Edition #117](https://git.github.io/rev_news/2024/11/30/edition-117/).
+    + Compare with [diffsitter](https://github.com/afnanenayet/diffsitter),
+      which uses [tree-sitter](https://tree-sitter.github.io/tree-sitter)
+      to create semantically meaningful diffs that ignore formatting differences like spacing.
+      It was mentioned in [Git Rev News Edition #77](https://git.github.io/rev_news/2021/07/31/edition-77/),
+      and is still marked as _work in progress_.
+    + Compare with [Graphtage](https://blog.trailofbits.com/2020/08/28/graphtage/),
+      which is a command line utility and underlying library
+      for semantically comparing and merging tree-like structures
+      such as JSON, JSON5, XML, HTML, YAML, and TOML files.
+      It was mentioned in [Git Rev News Edition #67](https://git.github.io/rev_news/2020/09/24/edition-67/).
++ [git-loom](https://narnaud.github.io/git-loom/) weaves your feature branches
+  into a single integration branch, so you can work on all of them at once — committing,
+  amending, splitting and reordering — without ever switching branches.
+  It is inspired by [Jujutsu](https://jj-vcs.dev/) and [GitButler](https://gitbutler.com/).
+  Written in Rust, under MIT license.
++ [enmetu](https://codefloe.com/fluado/enmetu) is a auto-commit tool that
+  commits and syncs a git working tree automatically.
+  You can run it inside a repository: it commits after you stop editing,
+  rebases onto the upstream, pushes, and pulls new commits.
+  It tries to avoid problems with [other auto-commit tools](https://codefloe.com/fluado/enmetu/src/branch/main/docs/comparison.md).
+  Written in TypeScript, under MIT license.
++ [Editorconfig-Checker](https://editorconfig-checker.github.io/) is a tool
+  A tool to verify that your files are in harmony with your [.editorconfig](https://editorconfig.org/).
+  Written in Go, under MIT license.
+    + [EditorConfig](https://editorconfig.org/), which is a file format and a collection of editor's plugins,
+      and which helps maintain consistent coding styles for multiple developers
+      working on the same project across various editors and IDEs,
+      was mentioned in passing in [Git Rev News Edition #44](https://git.github.io/rev_news/2018/10/24/edition-44/).
 + [Clockoli](https://clockoli.com/) is a free, open-source time tracker
   with GitHub as the backend. Track time spent on GitHub issues, pull requests,
   or on any website with a browser extension (currently only Chrome extension
@@ -552,6 +676,22 @@ __Git tools and sites__
   and a command line tool for time tracking.
   You can store `*.klg` files in a git repository.
   Written in Go, under MIT license.
++ [jj in 3D](https://brajeshwar.com/misc/jj/#1):
+  a browser-based visual and interactive way to learn
+  [Jujutsu](https://jj-vcs.github.io/) version control, one command at a time.
+  Created by Brajeshwar.  Made with AI, so the picture and its notes may not be accurate.<br>
+  Similar interactive tutorials, but for Git, include:
+    + [FluxGit Git School](https://fluxgit.com/learn/),
+      [Git-ing Over It](https://git-ing-over-it.vercel.app/), and
+      [Gitualize](https://gitualize.com/), all mentioned in
+      [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
+    + [LearnGit.io](https://learngit.io/), first mentioned in
+      [Git Rev News Edition #108](https://git.github.io/rev_news/2024/02/29/edition-108/).
+    + [Learn Git Branching](https://learngitbranching.js.org/), first mentioned in
+      [Git Rev News Edition #30](https://git.github.io/rev_news/2017/08/16/edition-30/).
++ [Jujutsu Primer](https://ethanlowman.com/posts/jj-primer/) by Ethan Lowman,
+  is a brief(ish) introduction to the [Jujutsu (`jj`)](https://docs.jj-vcs.dev/latest/)
+  version control system (VCS) for someone familiar with Git.
 
 
 ## Releases
