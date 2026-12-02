@@ -874,4 +874,4 @@ Jakub Narębski &lt;<jnareb@gmail.com>&gt;,
 Markus Jansen &lt;<mja@jansen-preisler.de>&gt; and
 Kaartic Sivaraam &lt;<kaartic.sivaraam@gmail.com>&gt;
 with help from Tian Yuchen, Tom Demers, Raman Gupta,
-Luca Milanesio and Amaresh Pelleti.
+Shiqi Cao, Luca Milanesio and Amaresh Pelleti.
