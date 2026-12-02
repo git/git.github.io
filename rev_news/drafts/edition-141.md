@@ -395,6 +395,13 @@ __Light reading__
      (for example Git command) if you made an error (like typos in command name),
      and it didn’t do what you wanted; the tool was first mentioned
      in [Git Rev News Edition #101](https://git.github.io/rev_news/2023/07/31/edition-101/).
++ [Git Recover Lost Commits: 12 Fixes for Common Mistakes](https://devtoolhub.com/git-recover-lost-commits/)
+  by Amaresh Pelleti on DevToolHub.
+  Twelve common Git mistakes, each fixed and verified on Git 2.56.0 in
+  throwaway repositories: `reflog` after `reset --hard`, deleted
+  branches, detached-HEAD commits, `ORIG_HEAD` after a merge or rebase,
+  dropped stashes, and `git fsck --lost-found` for staged work.
+  It lists what was not tested.
 + [Run Spindle CI in your Namespace workspace](https://tangled.org/blog/namespace-engine/)
   by Anirudh on Tangled Blog, continues series of articles about CI for Tangled
   ([Tangled](https://tangled.org/) is a social-enabled Git collaboration platform
