@@ -552,6 +552,13 @@ __Git tools and sites__
   without `git worktree add` copying gigabytes for each one.
   _Linux only_ (FUSE (kernel 5.1+), no root), requires `git` installed.
   Written in Rust, dual licensed under Apache 2.0 and MIT license, at your option.
++ [Pararepo](https://github.com/porcelaintech/pararepo/blob/main/README.en.md)
+  gives each native coding agent a separate Git worktree to develop and verify a task.
+  The dashboard tracks repositories, tasks, and shared results.
+  The agent delivers the result in the conversation where you requested it.
+  Changes enter the shared baseline after Pararepo verifies their source and checks.
+  See [screenshot of the tool in action](https://raw.githubusercontent.com/porcelaintech/pararepo-releases/dc458ddf10b642b5cec042c54980878423be468d/media/v0.2.0/Pararepo-lineage-en.png).
+  Written in TypeScript for Node\.js, under MIT license.
 + [Gnomon](https://www.bitsinfra.com/gnomon) ([docs](https://gnomon.bitsinfra.com/))
   is a PostgreSQL extension that gives your database branches, history, merges and undo.
   Intended to give each AI agent its own branch of your real database,
