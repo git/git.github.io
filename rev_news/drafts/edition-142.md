@@ -46,6 +46,10 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [git-remote-syncfolder](https://gitlab.com/git-remote-syncfolder/git-remote-syncfolder)
+  is a new experimental Git remote helper that uses a synced folder (Syncthing, Dropbox, ...)
+  as a Git remote. It is designed to avoid the corruption and lost pushes a bare repository
+  can suffer there, and keeps diverged pushes as conflict branches. Under MIT License.
 
 ## Releases
 
