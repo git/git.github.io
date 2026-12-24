@@ -46,6 +46,13 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [Ctrl+Why](https://github.com/DhanushKenkiri/ctrlwhy) shows why a line of code is there.
+  It starts from `git blame`, looks past commits that only reformatted or moved the line,
+  and quotes the reason from the commit message, the pull request or its review, word for word.
+  It can also warn when a change brings back something that was removed on purpose.
+  Command line tool and VS Code extension, under MIT License.
+  To [try it in the browser](https://ctrlwhy.web.app/try), change `github.com` to `ctrlwhy.web.app`
+  in the address of a line on GitHub.
 
 ## Releases
 
