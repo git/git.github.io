@@ -46,6 +46,14 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [co-op](https://github.com/LeoBernazzoli/co-op) is a plugin
+  for coding agents, for teams that work on one repository.
+  Before an agent edits a file that a teammate is changing,
+  it tries the edit as a Git merge with their unfinished version,
+  if they share it. If the two clash, the agent sees their lines.
+  Needs a small relay that the team runs itself.
+  Tried live with Claude Code, and in one session with Codex.
+  Written in TypeScript, under MIT license.
 
 ## Releases
 
