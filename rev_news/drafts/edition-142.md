@@ -46,6 +46,14 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [Branchkit](https://github.com/jvandenaardweg/branchkit) gives
+  a Git branch or worktree its own copy of your local PostgreSQL
+  dev database. A worktree has its own files, but it usually still
+  shares one database, so a migration on one branch can break the others.
+  You can compare a copy with your dev database,
+  and merge the rows you want to keep.
+  It comes with a skill for coding agents. For macOS and Linux.
+  Written in TypeScript, under Apache 2.0 license.
 
 ## Releases
 
