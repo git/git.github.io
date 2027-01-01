@@ -520,6 +520,13 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [Branchkit](https://github.com/jvandenaardweg/branchkit) clones
+  your local PostgreSQL dev database per Git branch or worktree,
+  data included, so a migration on one branch doesn't break the others.
+  You can compare a clone with your dev database,
+  and merge the rows you want to keep.
+  It comes with a skill for coding agents. For macOS and Linux.
+  Written in TypeScript, under Apache 2.0 license.
 
 ## Releases
 
