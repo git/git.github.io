@@ -523,6 +523,34 @@ welcome your thoughts and feedback!_
 
 __Various__
 
++ [What's new in Git 2.98.0?](https://about.gitlab.com/blog/whats-new-in-git-2-98-0/)
+  by Kaartic Sivaraam on GitLab Blog.
+  Covers headline changes for Git 3.0
+  (SHA-256 as default hash for **new** repositories,
+  reftable as the default reference storage format,
+  `main` as the default branch name,
+  Rust as a required build dependency),
+  storage layer becoming pluggable (though currently only with the `files` backend),
+  a [new tutorial](https://git-scm.com/docs/gittutorial) and a [guide to merge conflicts](https://git-scm.com/docs/gitmergeconflicts),
+  [`git blame`](https://git-scm.com/docs/git-blame) using `.git-blame-ignore-revs` as the default for `blame.ignoreRevsFile`,
+  [`includeIf`](https://git-scm.com/docs/git-config#_includes) learning to match the machine's hostname with [`hostname:`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-hostname),
+  adding `@{p}` as shorthand for `@{push}`,
+  [`git history`](https://git-scm.com/docs/git-history) picking up `squash` command,
+  and more.
++ [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
+  by Elijah Newren (@newren) on GitHub Blog.
+  Covers `incremental` mode for [`transfer.connectivityCheck`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-transferconnectivityCheck) setting for faster pushes into large repositories,
+  `git status` now suggesting `git merge --continue`,
+  nanosecond timestamps without recompiling with the new [`core.useNanosec`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-coreuseNanosec) setting,
+  [`hook.<event>.enabled`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-hookfriendly-nameenabled) set to `false` now disabling not only hook in question defined in configuration, but now also when it is a traditional script in your hooks directory,
+  the new [`--show-object-format`](https://git-scm.com/docs/git-ls-remote#Documentation/git-ls-remote.txt---show-object-format) option for `git ls-remote`,
+  and more.
++ [Git 2.98 Released In Closing In On Git 3.0](https://www.phoronix.com/news/Git-2.98-Released),
+  a short note by Michael Larabel on Phoronix.
++ [Git prepares for its 3.0 release](https://lwn.net/Articles/1113183/)
+  by Daroc Alden on LWN\.net
+  ([link for not those not subscribed to LWN.net](https://lwn.net/SubscriberLink/1113183/c9e242b2d7a591a6/).
+  Covers mainly the SHA-256 transition.
 + Google and the Gerrit community have shared plans to adopt SHA-256
   in JGit and Gerrit in 2027. Neither supports it yet, while [Git 3.0](https://git-scm.com/docs/BreakingChanges#_git_3_0)
   is set to make it the default for new repositories. See the
@@ -531,6 +559,13 @@ __Various__
   by Xing Huang of Google, and
   [SHA-256 is coming to Gerrit](https://www.youtube.com/watch?v=njRmuMqTM-I)
   by Luca Milanesio of GerritForge.
++ [SHA-256 Git repositories are now in public preview](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)
+  on GitHub Blog.
+    + See also [GitLab now supports SHA256 repositories](https://about.gitlab.com/blog/gitlab-now-supports-sha256-repositories/),
+      mentioned in [Git Rev News Edition #114](https://git.github.io/rev_news/2024/08/31/edition-114/).
+    + Contrast [Git 3.0's upcoming SHA-256 default will be a costly mistake](https://blog.gitbutler.com/git-3-sha-256),
+      mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
+
 
 __Light reading__
 
