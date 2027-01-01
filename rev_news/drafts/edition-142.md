@@ -254,9 +254,258 @@ for prefetching in partial clones, can lead to similar failures in
 other situations, which might lead to further improvements in the
 future.
 
-<!---
-## Developer Spotlight:
--->
+## Developer Spotlight: Siddharth Shrimali
+
+_Editor’s note: This edition features a retrospective interview with a
+contributor who worked on Git through a mentoring program. We hope
+the reflections shared by the GSoC contributor will provide an
+insightful perspective that benefits the community. As always, we
+welcome your thoughts and feedback!_
+
+* **Who are you and what do you do?**
+
+  My name is Siddharth Shrimali, and I’m currently an undergraduate
+  Computer Science student at [Walchand College of Engineering, Sangli](https://www.walchandsangli.ac.in/),
+  India. I love building systems from scratch and find it fascinating
+  to understand how things work under the hood, which is probably why
+  most of my programming is in C. I also have experience with Java
+  and have recently been exploring Rust.
+
+  I started contributing to open source in 2025, initially with small
+  fixes, and eventually found my way into Git itself.
+
+* **How did you initially become interested in contributing to Git,
+  and what motivated you to choose it as your GSoC project?**
+
+  A lot of my interest in Linux and open source developed through
+  my college's tech club, [Walchand Linux Users' Group (WLUG)](https://wcewlug.org/).
+
+  I had been using Git for quite a while when one day I decided to
+  start fiddling around with it. I came across `git rebase -i`,
+  which fascinated me at the time. I remember thinking,
+  "This is interesting! I wonder how this actually works underneath..."
+  That curiosity eventually led me to explore Git's source code
+  and, later, start contributing to it.
+
+  As for GSoC, I honestly didn't even know about the program initially.
+  One of my friends, [Bhargav](https://www.linkedin.com/in/bhargav-joshi-24747bj/), who was contributing to the Linux
+  kernel, introduced me to it.
+
+  I chose the project **["Improve Disk Space Recovery for Partial Clones"](https://summerofcode.withgoogle.com/programs/2026/projects/hs14IFAn)**.
+  I enjoy working with storage management, so it felt like a great
+  opportunity to explore something I genuinely found interesting.
+
+  I didn't start contributing with the sole intention of getting into
+  GSoC. I wanted to keep contributing regardless of the outcome, and
+  getting selected was a very pleasant surprise :)
+
+* **How do you feel your contribution has impacted the Git community
+  or the broader open source ecosystem?**
+
+  To summarise, my project addresses an issue with partial clones,
+  where files that Git downloads lazily can accumulate over time
+  and gradually take up a significant amount of disk space. I
+  implemented a new [`git repack --drop-filtered`](https://git-scm.com/docs/git-repack#Documentation/git-repack.txt---drop-filtered)
+  option, along with a `dry-run` mode, which allows users to
+  remove eligible locally downloaded blobs while retaining
+  the ability to fetch them again when needed.
+
+  I usually go through the Git mailing list every couple of days to
+  keep up with what's happening in the project. And I was actually
+  happy when I saw people reporting bugs in my feature : )
+
+  Now, I know that bugs aren't exactly something you're supposed to
+  celebrate, but, it meant that people had started using the feature,
+  trying it out, and finding things that I might not have caught
+  during development! Of course, I would rather have no bugs at all,
+  but seeing people actually use your work is a pretty great feeling.
+
+  More recently, another Git contributor built on top of this work
+  and submitted a [follow-up contribution](https://www.linkedin.com/in/bhargav-joshi-24747bj/)
+  introducing additional functionality. It's really nice to see
+  something you worked on being picked up and improved by someone else :)
+
+* **Is there any aspect of Git that you now see differently after
+  having contributed to it?**
+
+  Absolutely! Before contributing, I knew how to use Git, but I had
+  very little understanding of what actually happened internally when
+  I ran its commands.
+
+  After spending months reading its source code, I've realised just
+  how much goes on behind seemingly simple commands and developed a much
+  greater appreciation for the existing codebase. Even something like
+  `git add` involves several layers of object handling, index updates,
+  safety checks, and a lot of interesting engineering decisions behind it : )
+
+  Glad to be a part of it! :-)
+
+* **How do you balance your contributions with other responsibilities
+  like work or school?**
+
+  During the community bonding period, my semester examinations took up
+  quite a bit of time. My GSoC mentors were very understanding and
+  encouraged me to prioritise my exams at that point, so thanks [Christian](https://www.linkedin.com/in/christian-couder-569a731/)
+  and [Siddharth](https://www.linkedin.com/in/edith007/) :-)
+
+  Apart from that, I didn't face any major issues with my university. They
+  granted me leave to work on the project, which was really supportive of
+  them.
+
+* **Can you share how GSoC helped enhance your technical and
+  non-technical skills (like communication, project management,
+  etc.)?**
+
+  Technically, the biggest improvement was probably my ability to
+  navigate and understand a large existing codebase. Before this, most
+  of my programming experience involved writing smaller projects.
+  Working on Git taught me how to understand existing abstractions,
+  trace execution across different files, and make changes while
+  respecting the existing architecture and backward compatibility.
+
+  On the non-technical side, the Git mailing list was a completely
+  new experience for me. Learning to prepare patches, send revisions,
+  respond to reviews, and communicate technical decisions was a
+  significant learning experience.
+
+  I also started writing blogs to document my GSoC journey. This was
+  my first time consistently writing technical blogs. Trying to explain
+  complicated Git internals in a way that someone unfamiliar with them
+  could understand helped me improve how I communicate technical concepts.
+  Might as well check it out: [Here](https://siddharth.shrimali.info/#posts) ;)
+
+  I also got the opportunity to attend [Git Merge 2026](https://git-merge.com/)
+  in Portugal after GSoC. Thanks to the Git community! Getting to
+  interact with people from the Git community and others beyond
+  mailing-list discussions was a wonderful experience!
+
+* **What was your biggest takeaway or learning from GSoC that
+  you now apply regularly in your work?**
+
+  One thing that has really stuck with me is to read the code before
+  writing the code. This might sound fairly obvious, but I think it's
+  something that's easy to forget when you're about to start writing
+  a solution. I learned this very early during the coding period.
+  My initial approach involved implementing a custom object enumerator
+  for the project. 
+
+  I spent quite some time writing it, only to realise that Git already
+  had existing machinery that could be reused. I had to discard a
+  considerable amount of code and rethink my approach. At that time,
+  it was a little frustrating, especially after spending so much time
+  writing it. But looking back, it was one of the most valuable lessons
+  from the entire project.
+
+  Sometimes the best code you write is the code you realise you don't
+  need to write :-)
+
+* **What was the biggest challenge you faced during your contributions
+  to Git, and how did you overcome it?**
+
+  I think the biggest challenge was understanding the existing
+  architecture well enough to make changes safely. The project sounds
+  relatively straightforward at first: identify large blobs that have
+  been downloaded locally and remove them to reclaim disk space. But
+  the difficult part is making absolutely sure that deleting an object
+  doesn't result in permanent data loss.
+
+  There were several occasions when my initial assumptions turned out
+  to be wrong. One example was discovering that `git repack` handles
+  promisor objects through a separate path, which meant my initial
+  enumeration approach wasn't even looking at the objects I actually
+  needed to process. There were also smaller debugging issues that
+  sometimes took hours to understand. I remember spending quite some
+  time investigating an issue that eventually turned out to be a
+  misunderstanding of how one of the existing command-line options
+  worked.
+
+  What helped me most was reading existing implementations, going
+  through previous commits, and discussing design decisions with my
+  mentors and understanding the implications of a change before
+  implementing it.
+
+* **Have you thought about mentoring new GSoC / Outreachy students?**
+
+  Absolutely!! I would love to give back to the community and help
+  new contributors navigate the initial hurdles I faced and maybe
+  also learn something new!
+
+  I think explaining something to another person is a great way to
+  improve your own understanding of it. So it's a win-win! :-)
+
+* **If you could get a team of expert developers to work full time on
+  something in Git for a full year, what would it be?**
+
+  I would probably dedicate that time to improving Git's partial clone
+  support and repository maintenance.
+
+  Having spent an entire summer working on partial clones, I suppose
+  I'm a little biased now! :) Jokes apart, I feel there's still a lot
+  of room for improvement in this area.
+
+* **If you could remove something from Git without worrying about
+  backwards compatibility, what would it be?**
+
+  I would probably remove some of the limitations around rewriting
+  history and introduce something inspired by [Mercurial](https://www.mercurial-scm.org/)'s
+  [Changeset Evolution](https://mercurial-scm.org/doc/evolution/).
+
+  When rewriting history in Git, for example by amending or rebasing
+  commits, the rewritten commits receive new commit IDs. Although Git
+  provides mechanisms such as reflogs for local recovery or patch-IDs
+  to compare rewritten series, it doesn't natively maintain an explicit,
+  shared predecessor-to-successor relationship in the commit graph
+  itself.
+
+  As far as I am aware, Mercurial addresses this through obsolescence
+  markers, which mark changesets as obsolete and record their successors.
+  Preserving these explicit relationships can make managing frequently
+  revised patch series easier.
+
+* **What upcoming features or changes in Git are you particularly
+  excited about?**
+
+  I am particularly interested in following Git's ongoing work towards
+  SHA-256 object format support and how widely these repositories are
+  supported as the work progresses. I am also curious to see how hosting
+  platforms and other tools in the ecosystem adapt to it. ;-)
+
+* **What is your toolbox for interacting with the mailing list and for
+  development of Git?**
+
+  My development setup is fairly simple: I use Vim and Git (of course)
+  constantly, switching between a standalone terminal and [Zed](https://zed.dev/)
+  as needed.
+
+  I also use GitLab to maintain my development branches and keep track
+  of reviews and revisions. Nothing too fancy :)
+
+* **What is your advice for people who want to start Git development?
+  Where and how should they start?**
+
+  I would say, start by exploring the codebase and picking something
+  that genuinely interests you. Read the existing code, follow the
+  discussions on the mailing list, and don't hesitate to ask questions.
+  There's a lot to learn from other contributors and the community,
+  especially through code reviews.
+
+  And don't worry about getting everything right the first time.
+  Be open to feedback, keep experimenting, and most importantly, enjoy
+  the process :-)
+
+* **Would you recommend other students or contributors to participate
+  in the GSoC, Outreachy or other mentoring programs, working on
+  Git? Why? Do you have advice for them?**
+
+  Absolutely! I would recommend it, but my advice would be to be
+  genuinely interested in the project rather than focusing solely on
+  getting selected. I started contributing to Git without even knowing
+  about GSoC, and I think learning from experienced developers and
+  becoming part of the community are just as valuable as getting
+  selected. :)
+
+  All the best!
+
 
 ## Other News
 
