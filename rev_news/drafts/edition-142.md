@@ -523,6 +523,14 @@ welcome your thoughts and feedback!_
 
 __Various__
 
++ Google and the Gerrit community have shared plans to adopt SHA-256
+  in JGit and Gerrit in 2027. Neither supports it yet, while [Git 3.0](https://git-scm.com/docs/BreakingChanges#_git_3_0)
+  is set to make it the default for new repositories. See the
+  GerritMeets talks
+  [SHA-256 in JGit: Why, What, and When](https://www.youtube.com/watch?v=F5ET0oSBiko)
+  by Xing Huang of Google, and
+  [SHA-256 is coming to Gerrit](https://www.youtube.com/watch?v=njRmuMqTM-I)
+  by Luca Milanesio of GerritForge.
 
 __Light reading__
 
