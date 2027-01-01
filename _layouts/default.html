@@ -21,7 +21,17 @@
 
             <div class="site">
               <div class="header">
-                <!-- nothing yet -->
+                {% comment %}
+                  Show the front matter title as the page heading, except
+                  on Git Rev News pages (editions have their own heading)
+                  and on pages whose content already starts with an <h1>.
+                {% endcomment %}
+                {% assign content_start = content | strip | slice: 0, 3 %}
+                {% if page.title and content_start != "<h1" %}
+                  {% unless page.categories contains "news" or page.path contains "rev_news/" %}
+                    <h1>{{ page.title }}</h1>
+                  {% endunless %}
+                {% endif %}
               </div>
 
               {{ content }}
