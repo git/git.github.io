@@ -17,9 +17,21 @@ This edition covers what happened during the months of November and December 202
 
 ## Discussions
 
-<!---
 ### General
--->
+
++ [Outreachy selection results](https://lore.kernel.org/git/404de366-7e2f-4fe1-837c-03ad9302bba5@gmail.com/)
+
+The Git project has selected two contributors for Outreachy:
+
+- Okhuomon Ajayi will work on "Reduce Git's global state to enable
+  Git's libification", co-mentored by Usman Akinyemi and Kaartic
+  Sivaraam.
+- Cynthia Uche will work on "Improve how command arguments and options
+  are scanned and parsed", co-mentored by Christian Couder and
+  Siddharth Asthana.
+
+Congratulations to both, and many thanks to all the other contributors
+who applied for this round!
 
 <!---
 ### Reviews
