@@ -781,6 +781,12 @@ __Git tools and sites__
   Works with any model: the evidence comes from replays,
   not from the model's own explanation.
   Written in Python, under MIT license.
++ [Pull Request Inbox for Bitbucket](https://plugins.jetbrains.com/plugin/34993-pull-request-inbox-for-bitbucket)
+  and [Azure DevOps Pull Requests](https://plugins.jetbrains.com/plugin/34843-azure-devops-pull-requests)
+  are two JetBrains IDE plugins that list the pull requests waiting for your review
+  and show their diffs and discussions inside the IDE.
+  They support Bitbucket Cloud and Data Center (beta), and Azure DevOps Services and Server 2019 or later.
+  Closed source; reading is free, while approving, commenting and merging need a paid license.
 + [Git.GP](https://www.git.gp/) is an online game
   where you race in a track build by your GitHub commits heatmap.
 
