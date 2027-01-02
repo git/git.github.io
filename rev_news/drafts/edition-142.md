@@ -675,6 +675,17 @@ __Easy watching__
 
 __Git tools and sites__
 
++ [Git undo helper](https://shellstreak.com/tools/git-undo) from shellstreak
+  is a service that lets you pick what went wrong
+  (e.g., committed to the wrong branch, staged the wrong file, deleted a branch,
+  lost commits after `git reset --hard`, etc.: 26 situations in all)
+  and shows the commands that fix it, each one explained,
+  with a practice repository in the browser to try them on first.
+  The in-browser repository uses isomorphic-git; every situation's commands
+  are also run against real Git when the site is built, and the results are
+  compared ([how it is checked](https://shellstreak.com/about/how-we-check)).
+  Free, no account needed.
+  <!-- TODO: compare `thefuck` and similar services / tools -->
 + [deployhut.site](https://deployhut.site/) is a service to generate
   ready-made deploy configs for [sourcehut pages](https://srht.site/)
   You can pick your static site generator (HTML, Astro, Hugo, Jekyll, MkDocs, Pelican, etc.)
