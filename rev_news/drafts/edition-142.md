@@ -570,7 +570,12 @@ __Various__
   That makes it easier to tell whether a problem you found
   is really a security vulnerability in Git.
   Mentioned in [What's new in Git 2.98.0?](https://about.gitlab.com/blog/whats-new-in-git-2-98-0/).
-  <!-- TODO: mention articles about the issue of Git from Dropbox -->
+    + This new documentation might have been inspired by the tales like
+      [I got targeted](https://frankwiles.com/posts/i-got-targeted/) by Frank Wiles,
+      mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/);
+      see also [Making git hooks visible](https://nedbatchelder.com/blog/202610/making_git_hooks_visible)
+      and [Making git hooks visible in fish shell](https://git.github.io/rev_news/2026/10/31/edition-140/)
+      mentioned there too.
 + [Pushin becomes first Git forge to support post-quantum Git over SSH](https://pushin.eu/blog/2026-12-04-post-quantum-ssh)
   on Pushin\.eu blog.
   [Pushin.eu](https://pushin.eu/) is Git hosting site
@@ -580,7 +585,11 @@ __Various__
   then in [#140](https://git.github.io/rev_news/2026/10/31/edition-140/).
 + [GitLab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
   by Stan Hu on GitHub Blog.
-  <!-- TODO?: mention the problem with public key cryptography -->
+    + For a context, you can read, for example
+      [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+      and [New Cryptanalytic Results Against ECC](https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html) by Bruce Schneier,
+      [Some thoughts about Anthropic’s new cryptanalysis results](https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/) by Matthew Green,
+      [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) by John D. Cook.
 + [Post-quantum SSH keys are now supported in Tangled](https://tangled.org/blog/pq-ssh-keys/)
   by Anirudh on Tangled blog.
 + [Private repositories on Tangled are now in alpha](https://tangled.org/blog/private-alpha/)
@@ -595,11 +604,19 @@ __Light reading__
   by downloading only what’s needed upfront and fetching the rest on demand,
   using the SourceFS is virtual filesystem by source\.dev.
   Note: not publicly available.
-  <!-- TODO: mention other articles -->
 + [What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/)
   by Dina Kozlov, Zebulon Piasecki, and Dhruvil Moradiya
   on Cloudflare Blog.
-  <!-- TODO: mention other Cloudflare posts on the same topic -->
+    + You can find links to more articles about scaling Git
+      in the [previous edition](https://git.github.io/rev_news/2026/11/30/edition-141/):
+      by the Android ABFS Team on Google,
+      by the Folsom AI about _Aspen_,
+      by OpenAI about _Pando_,
+      by Cursor about _Origin_,
+      by Antropic about _Scion_ (and about it's inspiration: _Mononoke_),
+      about _Entire_,
+      about _Enroute_,
+      by Daniele Sassoli on GerritForge Blog about _GHS (Git-at-High-Speed)_.
 + [Counterexamples in Git Workflows, Part I](https://merge-base.com/articles/counterexamples-1)
   on [Merge Base](https://merge-base.com/) Git forge blog.
 + [I Found a 10-Year-Old Race Condition in Git](https://manthanguptaa.com/posts/10_year_old_git_race_condition/)
@@ -612,11 +629,18 @@ __Light reading__
 + [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
   by epilys, written for version 0.9.0 of [meli](https://meli-email.org/)
   (a configurable and extensible terminal e-mail client).
-  <!-- TODO: b4, lore -->
+    + See also articles about the [b4 tool](https://github.com/mricon/b4):
+      [Introducing b4 and patch attestation](https://people.kernel.org/monsieuricon/introducing-b4-and-patch-attestation) from [Git Rev News Edition #61](https://git.github.io/rev_news/2020/03/25/edition-61/),
+      [Sending a kernel patch with b4 (part 1)](https://people.kernel.org/monsieuricon/sending-a-kernel-patch-with-b4-part-1) in [Edition #95](https://git.github.io/rev_news/2023/01/31/edition-95/),
+      [Development tools: Sashiko, b4 review, and API specification](https://lwn.net/Articles/1063303/) in [Edition #131](https://git.github.io/rev_news/2026/01/31/edition-131/).
+    + See also [lore+lei: part 1, getting started](https://people.kernel.org/monsieuricon/lore-lei-part-1-getting-started),
+      mentioned in passing in [Git Rev News Edtion #105](https://git.github.io/rev_news/2023/11/30/edition-105/).
 + [Per Task Git Worktrees or a Fixed Pool of Clones for Parallel Coding Agents](https://rex.mindmeld360.com/blog/per-task-git-worktrees-or-a-fixed-pool-of-clones)
   by Tomer Ben David on RexIDE blog.
-  <!-- TODO: mention tools for managing worktrees -->
-  <!-- TODO: mention worktree is not a security boundary -->
+    + See also [Git worktrees are not an isolation boundary for coding agents](https://fletch.sh/blog/git-worktrees-vs-clones-for-ai-agents/)
+      (mentioned in [Git Rev News Edition #138](https://git.github.io/rev_news/2026/08/31/edition-138/)), and
+      [Worktrees do not remove the collision. They move it to merge time.](https://foremerge.com/blog/worktrees-move-the-collision-to-merge-time/)
+      (mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/)).
 + [Ensuring Git formats files before they're committed, without pre-commit hooks](https://www.jvt.me/posts/2026/12/24/git-format/),
   but with `filter` attribute in `.gitattributes` and in Git configuration file.
   Written by Jamie Tanna on his blog.
@@ -628,8 +652,9 @@ __Light reading__
 + [What broke when I enabled PQC (Post-Quantum Cryptography) for Git and SSH](https://nordlenord.github.io/my-shared-notes/),
   a note by nordlenord.
 + [A purely functional version control system](https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system):
-  and idea by Farid Zakaria.
-  <!-- TODO?: compare Pijul and Darcs, maybe -->
+  an idea by Farid Zakaria.
+    + Compare and contrast [Darcs](https://darcs.net/) and [Pijul](https://pijul.org/)
+      version control systems based on theory of patches.
 + [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
   by Matthew Sanabria on his blog.
   The post mentions
@@ -649,7 +674,8 @@ __Light reading__
   as one of possible alternatives.
 + [Semantic Versioning is Dead: Long live Monotonic Versioning.](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
   by Mike Dalessio on his blog.
-  <!-- TODO: mentione SemVer -->
+    + [Semantic Versioning Specification (SemVer)](https://semver.org/)
+      was first mentioned in [Git Rev News Edition #94](https://git.github.io/rev_news/2022/12/31/edition-94/).
 + [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
   by Paul Mairo on his blog.
     + [Jujutsu (`jj`)](https://jj-vcs.github.io/jj/), a Git-compatible version control system,
@@ -694,7 +720,18 @@ __Git tools and sites__
   are also run against real Git when the site is built, and the results are
   compared ([how it is checked](https://shellstreak.com/about/how-we-check)).
   Free, no account needed.
-  <!-- TODO: compare `thefuck` and similar services / tools -->
+    + Compare the [Oh Shit, Git!?!](http://ohshitgit.com/) / [Dangit, Git!?!](https://dangitgit.com/)
+      website by Katie Sylor-Miller,
+      first mentioned in [Git Rev News Edition #19](https://git.github.io/rev_news/2016/09/14/edition-19/),
+      and [GIT.WTF!?!](https://git.wtf/) website,
+      mentioned in [Git Rev News Edition #126](https://git.github.io/rev_news/2025/08/31/edition-126/).
+    + See also [thefuck](https://github.com/nvbn/thefuck), a command line application
+      which corrects your previous console command (for example Git command)
+      if you made an error (like typos in command name), and it _didn't_ do what you wanted;
+      the tool was first mentioned in [Git Rev News Edition #101](https://git.github.io/rev_news/2023/07/31/edition-101/).
+      There exist similar but Git-specific tools, like [git-oops](https://github.com/jvns/git-oops)
+      (mentioned in [Git Rev News Edition #106](https://git.github.io/rev_news/2023/12/31/edition-106/)),
+      though less mature.
 + [deployhut.site](https://deployhut.site/) is a service to generate
   ready-made deploy configs for [sourcehut pages](https://srht.site/)
   You can pick your static site generator (HTML, Astro, Hugo, Jekyll, MkDocs, Pelican, etc.)
@@ -724,8 +761,12 @@ __Git tools and sites__
   and pull request review, with a code editor and terminal in the same window.
   It also opens repositories on an SSH host, in a Docker or Podman container, or inside WSL.
   [LazyGit](https://github.com/jesseduffield/lazygit) handles many of the core Git operations.
-  <!-- TODO: links and references for LazyGit -->
   Written in Go, under MIT license.
+    + [lazygit](https://github.com/jesseduffield/lazygit) is simple [windowed] terminal UI for git commands, written in Go,
+      first mentioned in [Git Rev News Edition #42](https://git.github.io/rev_news/2018/08/22/edition-42/);
+      you can find links to other articles about this tool in [Edition #61](https://git.github.io/rev_news/2020/03/25/edition-61/)
+      [#81](https://git.github.io/rev_news/2021/11/29/edition-81/), and
+      [#102](https://git.github.io/rev_news/2023/08/31/edition-102/).
 + [GitFlow](https://bestolk.github.io/GitFlow-Release/)
   is a local-first Git & GitHub client for Android
   built with Kotlin, Jetpack Compose and [JGit](https://github.com/eclipse-jgit/jgit).
@@ -735,7 +776,11 @@ __Git tools and sites__
   It uses DuckDB to execute queries against the streaming output of native git commands.
   Point it at any checkout or bare repo and run a query and see results.
   Written in Rust, under MIT license.
-  <!-- TODO: mention similar tools -->
+    + You can find links to other tools for querying Git with SQL, like
+      [Gitbase](https://github.com/src-d/gitbase),
+      [MergeStat](https://github.com/mergestat/mergestat), and
+      [Gitana](https://livablesoftware.com/gitana-sql-git-repository-inspector/),
+      in [Git Rev News Edition #82](https://git.github.io/rev_news/2021/12/30/edition-82/).
 + [staged-rs](https://github.com/afonsojramos/staged-rs) is a fast, zero-C Rust engine
   and CLI for running tasks on Git staged files.  Requires Git 2.32.0 or later on `PATH`.
   Faster than [lint-staged](https://github.com/lint-staged/lint-staged).
@@ -767,7 +812,11 @@ __Git tools and sites__
   but without the downsides of monorepos.
   Keep your repositories independent (their own git history, CI, ownership boundaries),
   but operate on them as a cohesive unit.
-  <!-- TODO: contrast JOSH, monorepo that can look like independent repos -->
+    + Contrast [Josh](https://josh-project.dev/) (Just One Single History),
+      a tool that combines the advantages of monorepos with those of multirepos
+      in a different way: by leveraging a blazingly fast, incremental,
+      and reversible implementation of Git history filtering.
+      It was first mentioned in [Git Rev News Edition #129](https://git.github.io/rev_news/2025/11/30/edition-129/).
 + [dotenc](https://dotenc.org/) is a tool that provides
   Git-native encrypted environments powered by your SSH keys.
   It allows you to keep your environments next to your code:
@@ -788,19 +837,26 @@ __Git tools and sites__
   for running coding agents (or other tasks) side by side on the same project.
   Each task gets its own folder and Git branch,
   so two agents can edit the same file without overwriting each other's changes.
-  <!-- TODO: mention other solutions -->
   Written in Rust, under Apache 2.0 license.
 + [Worktree-Compose](https://www.worktree-compose.com/) (WTC)
   is a zero-config Docker Compose
   for git worktrees and parallel AI agents:
   own ports, database and `.env` per worktree.
   Written in TypeScript, under MIT license.
+    + See also lists of different worktree management tools,
+      many with CoW (Copy-on-Write) cache
+      (like [Riftri](https://riftri.dev/) or [Clove](https://clove.fast/))
+      in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/)
+      and [#141](https://git.github.io/rev_news/2026/11/30/edition-141/).
 + [ctxblame](https://github.com/kekeandzeyu/ctxblame) is "git blame"
   for LLM agent decisions: replay one recorded LLM request
   with pieces of context removed and report which chunk caused the decision.
   Works with any model: the evidence comes from replays,
   not from the model's own explanation.
   Written in Python, under MIT license.
+    + See also [git blame, but for conversations](https://www.staycaffeinated.com/2026/11/09/git-blame-for-conversations)
+      about experimental Claude-only [loch](https://github.com/ness-dev/loch) tool,
+      mentioned in [previous edition](https://git.github.io/rev_news/2026/11/30/edition-141/).
 + [Pull Request Inbox for Bitbucket](https://plugins.jetbrains.com/plugin/34993-pull-request-inbox-for-bitbucket)
   and [Azure DevOps Pull Requests](https://plugins.jetbrains.com/plugin/34843-azure-devops-pull-requests)
   are two JetBrains IDE plugins that list the pull requests waiting for your review
