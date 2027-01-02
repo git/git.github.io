@@ -549,7 +549,7 @@ __Various__
   a short note by Michael Larabel on Phoronix.
 + [Git prepares for its 3.0 release](https://lwn.net/Articles/1113183/)
   by Daroc Alden on LWN\.net
-  ([link for not those not subscribed to LWN.net](https://lwn.net/SubscriberLink/1113183/c9e242b2d7a591a6/).
+  ([link for not those not subscribed to LWN.net](https://lwn.net/SubscriberLink/1113183/c9e242b2d7a591a6/)).
   Covers mainly the SHA-256 transition.
 + Google and the Gerrit community have shared plans to adopt SHA-256
   in JGit and Gerrit in 2027. Neither supports it yet, while [Git 3.0](https://git-scm.com/docs/BreakingChanges#_git_3_0)
@@ -565,15 +565,224 @@ __Various__
       mentioned in [Git Rev News Edition #114](https://git.github.io/rev_news/2024/08/31/edition-114/).
     + Contrast [Git 3.0's upcoming SHA-256 default will be a costly mistake](https://blog.gitbutler.com/git-3-sha-256),
       mentioned in [Git Rev News Edition #140](https://git.github.io/rev_news/2026/10/31/edition-140/).
++ The new [gitsecurityboundary(7)](https://git-scm.com/docs/gitsecurityboundary) manpage
+  lists what Git protects you against and what's left to you.
+  That makes it easier to tell whether a problem you found
+  is really a security vulnerability in Git.
+  Mentioned in [What's new in Git 2.98.0?](https://about.gitlab.com/blog/whats-new-in-git-2-98-0/).
+  <!-- TODO: mention articles about the issue of Git from Dropbox -->
++ [Pushin becomes first Git forge to support post-quantum Git over SSH](https://pushin.eu/blog/2026-12-04-post-quantum-ssh)
+  on Pushin\.eu blog.
+  [Pushin.eu](https://pushin.eu/) is Git hosting site
+  advocating that it is hosted in Europe, under EU law;
+  currently in invite-only beta.
+  First mentioned in [Git Rev News Edition #139](https://git.github.io/rev_news/2026/09/30/edition-139/),
+  then in [#140](https://git.github.io/rev_news/2026/10/31/edition-140/).
++ [GitLab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+  by Stan Hu on GitHub Blog.
+  <!-- TODO?: mention the problem with public key cryptography -->
++ [Post-quantum SSH keys are now supported in Tangled](https://tangled.org/blog/pq-ssh-keys/)
+  by Anirudh on Tangled blog.
++ [Private repositories on Tangled are now in alpha](https://tangled.org/blog/private-alpha/)
+  by Akshay on Tangled Blog.
++ [GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+  by Swati Khandelwal on The Hacker News.
 
 
 __Light reading__
+
++ [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
+  by downloading only what’s needed upfront and fetching the rest on demand,
+  using the SourceFS is virtual filesystem by source\.dev.
+  Note: not publicly available.
+  <!-- TODO: mention other articles -->
++ [What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/)
+  by Dina Kozlov, Zebulon Piasecki, and Dhruvil Moradiya
+  on Cloudflare Blog.
+  <!-- TODO: mention other Cloudflare posts on the same topic -->
++ [Counterexamples in Git Workflows, Part I](https://merge-base.com/articles/counterexamples-1)
+  on [Merge Base](https://merge-base.com/) Git forge blog.
++ [I Found a 10-Year-Old Race Condition in Git](https://manthanguptaa.com/posts/10_year_old_git_race_condition/)
+  by Manthan Gupta on his blog.
+  The problem was with the interference between `git push` and background maintenance
+  started by an earlier push, as a time-of-check to time-of-use (TOCTOU) race.
+  It was not worth caring about at human push rates (subsequent push succeeds) in 2013.
+  [Sent to git mailing list](https://lore.kernel.org/git/20261216074056.95818-1-manthangupta109@gmail.com/),
+  work in progress.
++ [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
+  by epilys, written for version 0.9.0 of [meli](https://meli-email.org/)
+  (a configurable and extensible terminal e-mail client).
+  <!-- TODO: b4, lore -->
++ [Per Task Git Worktrees or a Fixed Pool of Clones for Parallel Coding Agents](https://rex.mindmeld360.com/blog/per-task-git-worktrees-or-a-fixed-pool-of-clones)
+  by Tomer Ben David on RexIDE blog.
+  <!-- TODO: mention tools for managing worktrees -->
+  <!-- TODO: mention worktree is not a security boundary -->
++ [Ensuring Git formats files before they're committed, without pre-commit hooks](https://www.jvt.me/posts/2026/12/24/git-format/),
+  but with `filter` attribute in `.gitattributes` and in Git configuration file.
+  Written by Jamie Tanna on his blog.
++ [Moving away from ssh keys for git](https://iamkonstantin.eu/blog/moving-away-from-ssh-keys-for-git/)
+  (for security, when using AI agents that can make use of them)
+  by Konstantin.
++ [Post-Quantum GitHub SSH](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+  by Paul Bauer on bauer\.codes.
++ [What broke when I enabled PQC (Post-Quantum Cryptography) for Git and SSH](https://nordlenord.github.io/my-shared-notes/),
+  a note by nordlenord.
++ [A purely functional version control system](https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system):
+  and idea by Farid Zakaria.
+  <!-- TODO?: compare Pijul and Darcs, maybe -->
++ [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
+  by Matthew Sanabria on his blog.
+  The post mentions
+  [Ghostty leaving GitHub](https://mitchellh.com/writing/ghostty-leaving-github) (in [Git Rev News Edition #134](https://git.github.io/rev_news/2026/04/30/edition-134/)) and
+  [The Missing GitHub Status Page](https://mrshu.github.io/github-statuses/) (in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)).
+  The author is moving to [Tangled](https://tangled.org/) federated code forge,
+  built on AT Protocol / ATProto (which also powers the [BlueSky](https://bsky.app/) microblogging federated social media service),
+  which was first mentioned in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/),
+  and most recently in [Edition #141](https://git.github.io/rev_news/2026/11/30/edition-141/).
++ [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
+  by Alex Chan on her blog, licensed under CC-BY-4.0.
+  Inspired by [Stagit](https://codemadness.org/stagit.html),
+  a static Git page generator written by Hiltjo Posthuma,
+  mentioned in [Git Rev News Edition #30](https://git.github.io/rev_news/2017/08/16/edition-30/).
+  Mentions self-hosting a Git forge or Git browser like Gitea or Gitweb,
+  or [BugStage](https://bugstage.dev/) (mentioned in [Git Rev News Edition #141](https://git.github.io/rev_news/2026/11/30/edition-141/))
+  as one of possible alternatives.
++ [Semantic Versioning is Dead: Long live Monotonic Versioning.](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
+  by Mike Dalessio on his blog.
+  <!-- TODO: mentione SemVer -->
++ [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
+  by Paul Mairo on his blog.
+    + [Jujutsu (`jj`)](https://jj-vcs.github.io/jj/), a Git-compatible version control system,
+      written in Rust, which was first mentioned in
+      [Git Rev News Edition #85](https://git.github.io/rev_news/2022/03/31/edition-85/).
++ [Changing a Gitlab CI job image based on a previous job](https://www.mikestreety.co.uk/blog/changing-a-gitlab-ci-job-image-based-on-a-previous-job/)
+  by Mike Street on his blog.
+  The idea is to re-use installed local version of Playwright from previous job,
+  instead of downloading the new version and the relevant browsers.
++ [Cutter: GitHub Actions Workflows for Trunk-Based Development](https://kerrick.blog/articles/2026/cutter-github-actions-workflows-for-trunk-based-development/)
+  by Kerrick Long on his blog.
++ [Sweeping Weekly for Slow GitHub Actions CI](https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci.html)
+  (with AI agent) by Daniel Doubrovkine on dB.
++ [Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot](https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/)
+  by Soatok on Dhole Moments.
++ [A Quarter of All Broken GitHub Sponsors Money is Mine: A timeline of shouting into the void: GitHub's customer (dis)service](https://excomdotdev.substack.com/p/a-quarter-of-all-broken-github-sponsors)
+  by Joe on his Substack blog.
+
 
 <!---
 __Easy watching__
 -->
 
 __Git tools and sites__
+
++ [deployhut.site](https://deployhut.site/) is a service to generate
+  ready-made deploy configs for [sourcehut pages](https://srht.site/)
+  You can pick your static site generator (HTML, Astro, Hugo, Jekyll, MkDocs, Pelican, etc.)
+  and get a manifest that publishes your site to sourcehut pages with every push.
+    +  Sourcehut, or [sr.ht](https://sr.ht/), is a software forge which was first mentioned
+       in [Git Rev News Edition #46](https://git.github.io/rev_news/2018/12/19/edition-46/#other-news).
++ [Gitilla](https://gitilla.github.io/) is a desktop Git client
+  for people who live in the commit graph.
+  Stage individual lines, bisect regressions in isolated worktrees,
+  resolve merge conflicts side by side, automate multi-branch promotions,
+  and watch GitHub, GitLab, Forgejo & Gitea pipelines,
+  using fast, native desktop app built with [Tauri 2](https://v2.tauri.app/) framework and Rust.
+  Under Apache 2.0 license.
++ [Gitunia](https://gitunia.github.io/) is a keyboard-first terminal Git client:
+  a real commit graph, first-class branches and worktrees, vim-style modal navigation.
+  The mouse is optional but fully functional.
+  Written in C#, uses Terminal.Gui .NET UI toolkit,
+  needs Git 2.43 or newer on your `PATH`, under MIT license.
++ [GitVolt](https://gitvolt.com/) is a fast, native, keyboard-friendly desktop Git client
+  with a commit graph at its heart, inspired by [GitKraken](https://www.gitkraken.com/).
+  It's built with a Rust core (using [gitoxide](https://github.com/GitoxideLabs/gitoxide)
+  for most reads and the `git` CLI for writes), and a native UI drawn with [GPUI](https://www.gpui.rs/), Zed's UI framework.
+  Under MIT license.
++ [lazygitGo](https://github.com/FleetingEcho/lazygitGo) is
+  a lightning-fast, feature-rich native client for Git and Jujutsu (`jj`).
+  You get the commit graph, line-by-line staging, conflict resolution next to the diff
+  and pull request review, with a code editor and terminal in the same window.
+  It also opens repositories on an SSH host, in a Docker or Podman container, or inside WSL.
+  [LazyGit](https://github.com/jesseduffield/lazygit) handles many of the core Git operations.
+  <!-- TODO: links and references for LazyGit -->
+  Written in Go, under MIT license.
++ [GitFlow](https://bestolk.github.io/GitFlow-Release/)
+  is a local-first Git & GitHub client for Android
+  built with Kotlin, Jetpack Compose and [JGit](https://github.com/eclipse-jgit/jgit).
+  Under Apache 2.0 license.
++ [askgit](https://github.com/patrickdevivo/askgit) is a CLI
+  for querying git history and file contents with SQL.
+  It uses DuckDB to execute queries against the streaming output of native git commands.
+  Point it at any checkout or bare repo and run a query and see results.
+  Written in Rust, under MIT license.
+  <!-- TODO: mention similar tools -->
++ [staged-rs](https://github.com/afonsojramos/staged-rs) is a fast, zero-C Rust engine
+  and CLI for running tasks on Git staged files.  Requires Git 2.32.0 or later on `PATH`.
+  Faster than [lint-staged](https://github.com/lint-staged/lint-staged).
+  Under MIT license.
++ [Branchweft](https://github.com/metraflaxtech-png/branchweft)
+  is a local Git CLI that shows which files changed since you last reviewed a pull request,
+  even after a rebase, allowing to review only what changed.
+  See the [tool overview](https://metraflaxtech-png.github.io/branchweft/overview.html)
+  and try the [live interactive demo](https://metraflaxtech-png.github.io/branchweft/review.html).
+  Written in Python, requires Git to be installed, under MIT license.
++ [Kanko](https://github.com/AfonsoPaiva/kanko) is a fast, 100% local Rust Git hook for active human code review.
+  It can block leaks of secrets and filter by risk & AST;
+  it provides two verification modes: interactive pre-commit review
+  (TUI or [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=paiva01.kanko-git))
+  or direct commit-message validation.  Under MIT license.
++ [Axiomlet](https://github.com/dranzer98/axiomlet) is
+  an open-source, local-first, deterministic engineering policy checker.
+  Your team writes explicit rules in `.axiomlet.yml`;
+  Axiomlet evaluates them against a Git change set and reports clear, structured findings.
+  It answers whether the patch satisfies configured companions and policies
+  (tests, migrations, docs, architecture, protected paths).
+  Written in TypeScript, under MIT license.
++ [ghq](https://github.com/x-motemen/ghq) is a tool to manage remote repository clones.
+  Written in Go, under MIT license.
+  See also [ghq: a home for git clones](https://perrotta.dev/2026/12/ghq-a-home-for-git-clones/)
+  by Thiago Perrotta on their blog.
++ [Meta](https://github.com/gitkb/meta) is a tool
+  to make multi-repo architectures feel like [monorepos](https://monorepo.tools/#what-is-a-monorepo),
+  but without the downsides of monorepos.
+  Keep your repositories independent (their own git history, CI, ownership boundaries),
+  but operate on them as a cohesive unit.
+  <!-- TODO: contrast JOSH, monorepo that can look like independent repos -->
++ [dotenc](https://dotenc.org/) is a tool that provides
+  Git-native encrypted environments powered by your SSH keys.
+  It allows you to keep your environments next to your code:
+  encrypted in Git repository, and unlocked with your SSH key.
+  Written in TypeScript, under MIT license.
++ [nyne](https://github.com/Lokaltog/nyne)
+  is a <abbr title="Filesystem in Userspace">FUSE</abbr> overlay
+  exposing decomposed source symbols, LSP intelligence, and git history as virtual files.
+  Designed for LLM agents, useful for anyone.
+  For example, to get every version of a function, as readable files,
+  you can use `ls lib.rs@/symbols/process_data@/git/history/`.
+  Written in Rust, under MIT license.
++ [DifflyWiki](https://github.com/IPv6/DifflyWiki) is a tiny, git-diff-friendly single-file wiki.
+  Inspired by [Teddy Wiki Lite](https://github.com/crystal-world-project/crystal-world)
+  and [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5).
+  Written in Python (and HTML), under MIT license.
++ [Roomkey](https://github.com/rehearsal-labs/roomkey) is an open-source command-line tool
+  for running coding agents (or other tasks) side by side on the same project.
+  Each task gets its own folder and Git branch,
+  so two agents can edit the same file without overwriting each other's changes.
+  <!-- TODO: mention other solutions -->
+  Written in Rust, under Apache 2.0 license.
++ [Worktree-Compose](https://www.worktree-compose.com/) (WTC)
+  is a zero-config Docker Compose
+  for git worktrees and parallel AI agents:
+  own ports, database and `.env` per worktree.
+  Written in TypeScript, under MIT license.
++ [ctxblame](https://github.com/kekeandzeyu/ctxblame) is "git blame"
+  for LLM agent decisions: replay one recorded LLM request
+  with pieces of context removed and report which chunk caused the decision.
+  Works with any model: the evidence comes from replays,
+  not from the model's own explanation.
+  Written in Python, under MIT license.
++ [Git.GP](https://www.git.gp/) is an online game
+  where you race in a track build by your GitHub commits heatmap.
 
 
 ## Releases
