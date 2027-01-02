@@ -333,7 +333,7 @@ welcome your thoughts and feedback!_
   but seeing people actually use your work is a pretty great feeling.
 
   More recently, another Git contributor built on top of this work
-  and submitted a [follow-up contribution](https://www.linkedin.com/in/bhargav-joshi-24747bj/)
+  and submitted a [follow-up contribution](https://lore.kernel.org/git/pull.2352.v2.git.1797014251.gitgitgadget@gmail.com/)
   introducing additional functionality. It's really nice to see
   something you worked on being picked up and improved by someone else :)
 
