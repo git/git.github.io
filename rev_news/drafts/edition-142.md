@@ -101,7 +101,7 @@ the object database.
 
 Kristofer Karlsson replied to the bug report with an analysis of
 the root cause. He found that the object the server refused was not
-part of either side of the merge, nor of the merge base. It was
+part of either side of the merge, or of the merge base. It was
 actually the content-merged blob that `git merge` had just written
 as a loose object. As writing a loose object didn't update the
 cache, the cache became stale if the corresponding sharding
@@ -549,7 +549,7 @@ __Various__
   a short note by Michael Larabel on Phoronix.
 + [Git prepares for its 3.0 release](https://lwn.net/Articles/1113183/)
   by Daroc Alden on LWN\.net
-  ([link for not those not subscribed to LWN.net](https://lwn.net/SubscriberLink/1113183/c9e242b2d7a591a6/)).
+  ([link for those not subscribed to LWN.net](https://lwn.net/SubscriberLink/1113183/c9e242b2d7a591a6/)).
   Covers mainly the SHA-256 transition.
 + Google and the Gerrit community have shared plans to adopt SHA-256
   in JGit and Gerrit in 2027. Neither supports it yet, while [Git 3.0](https://git-scm.com/docs/BreakingChanges#_git_3_0)
@@ -573,7 +573,7 @@ __Various__
   <!-- TODO: mention articles about the issue of Git from Dropbox -->
 + [Pushin becomes first Git forge to support post-quantum Git over SSH](https://pushin.eu/blog/2026-12-04-post-quantum-ssh)
   on Pushin\.eu blog.
-  [Pushin.eu](https://pushin.eu/) is Git hosting site
+  [Pushin.eu](https://pushin.eu/) is a Git hosting site
   advocating that it is hosted in Europe, under EU law;
   currently in invite-only beta.
   First mentioned in [Git Rev News Edition #139](https://git.github.io/rev_news/2026/09/30/edition-139/),
@@ -593,7 +593,7 @@ __Light reading__
 
 + [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
   by downloading only what’s needed upfront and fetching the rest on demand,
-  using the SourceFS is virtual filesystem by source\.dev.
+  using the SourceFS virtual filesystem by source\.dev.
   Note: not publicly available.
   <!-- TODO: mention other articles -->
 + [What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/)
@@ -628,14 +628,14 @@ __Light reading__
 + [What broke when I enabled PQC (Post-Quantum Cryptography) for Git and SSH](https://nordlenord.github.io/my-shared-notes/),
   a note by nordlenord.
 + [A purely functional version control system](https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system):
-  and idea by Farid Zakaria.
+  an idea by Farid Zakaria.
   <!-- TODO?: compare Pijul and Darcs, maybe -->
 + [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
   by Matthew Sanabria on his blog.
   The post mentions
   [Ghostty leaving GitHub](https://mitchellh.com/writing/ghostty-leaving-github) (in [Git Rev News Edition #134](https://git.github.io/rev_news/2026/04/30/edition-134/)) and
   [The Missing GitHub Status Page](https://mrshu.github.io/github-statuses/) (in [Git Rev News Edition #132](https://git.github.io/rev_news/2026/02/28/edition-132/)).
-  The author is moving to [Tangled](https://tangled.org/) federated code forge,
+  The author is moving to [Tangled](https://tangled.org/), a federated code forge
   built on AT Protocol / ATProto (which also powers the [BlueSky](https://bsky.app/) microblogging federated social media service),
   which was first mentioned in [Git Rev News Edition #125](https://git.github.io/rev_news/2025/07/31/edition-125/),
   and most recently in [Edition #141](https://git.github.io/rev_news/2026/11/30/edition-141/).
@@ -706,7 +706,7 @@ __Git tools and sites__
   Stage individual lines, bisect regressions in isolated worktrees,
   resolve merge conflicts side by side, automate multi-branch promotions,
   and watch GitHub, GitLab, Forgejo & Gitea pipelines,
-  using fast, native desktop app built with [Tauri 2](https://v2.tauri.app/) framework and Rust.
+  using fast, native desktop app built with the [Tauri 2](https://v2.tauri.app/) framework and Rust.
   Under Apache 2.0 license.
 + [Gitunia](https://gitunia.github.io/) is a keyboard-first terminal Git client:
   a real commit graph, first-class branches and worktrees, vim-style modal navigation.
@@ -750,7 +750,7 @@ __Git tools and sites__
   It can block leaks of secrets and filter by risk & AST;
   it provides two verification modes: interactive pre-commit review
   (TUI or [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=paiva01.kanko-git))
-  or direct commit-message validation.  Under MIT license.
+  or direct commit message validation.  Under MIT license.
 + [Axiomlet](https://github.com/dranzer98/axiomlet) is
   an open-source, local-first, deterministic engineering policy checker.
   Your team writes explicit rules in `.axiomlet.yml`;
@@ -793,7 +793,7 @@ __Git tools and sites__
 + [Worktree-Compose](https://www.worktree-compose.com/) (WTC)
   is a zero-config Docker Compose
   for git worktrees and parallel AI agents:
-  own ports, database and `.env` per worktree.
+  separate ports, database and `.env` per worktree.
   Written in TypeScript, under MIT license.
 + [ctxblame](https://github.com/kekeandzeyu/ctxblame) is "git blame"
   for LLM agent decisions: replay one recorded LLM request
@@ -808,7 +808,7 @@ __Git tools and sites__
   They support Bitbucket Cloud and Data Center (beta), and Azure DevOps Services and Server 2019 or later.
   Closed source; reading is free, while approving, commenting and merging need a paid license.
 + [Git.GP](https://www.git.gp/) is an online game
-  where you race in a track build by your GitHub commits heatmap.
+  where you race in a track built from your GitHub commits heatmap.
 
 
 ## Releases
