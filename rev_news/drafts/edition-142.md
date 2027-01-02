@@ -673,6 +673,15 @@ __Light reading__
 __Easy watching__
 -->
 
+__Newsletters__
+
++ [This Week in Source Control:  2 December 2026](https://nesbitt.io/2026/12/02/this-week-in-source-control.html) by Andrew Nesbitt.
++ [This Week in Source Control:  9 December 2026](https://nesbitt.io/2026/12/09/this-week-in-source-control.html) by Andrew Nesbitt.
++ [This Week in Source Control: 16 December 2026](https://nesbitt.io/2026/12/16/this-week-in-source-control.html) by Andrew Nesbitt.
++ [This Week in Source Control: 23 December 2026](https://nesbitt.io/2026/12/23/this-week-in-source-control.html) by Andrew Nesbitt.
++ [This Week in Source Control: 30 December 2026](https://nesbitt.io/2026/12/30/this-week-in-source-control.html) by Andrew Nesbitt.
+
+
 __Git tools and sites__
 
 + [Git undo helper](https://shellstreak.com/tools/git-undo) from shellstreak
